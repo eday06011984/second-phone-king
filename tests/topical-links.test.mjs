@@ -96,6 +96,13 @@ test('used-phone selection answer links directly to the inspection checklist',()
  assert.match(page,/確認前機主已解除 iCloud 或 Google 帳號且手機可正常重置/);
 });
 
+test('used-phone buying precautions use the fixed query and link to the checklist',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["買二手機注意事項",[^\n]+"\/guides\/used-phone-checklist", "開啟購買注意事項與驗機清單"\]/);
+ assert.match(page,/請賣方解除 iCloud、Google 帳號及裝置管理並確認可正常重置/);
+ assert.doesNotMatch(page,/買二手機有哪些注意事項？/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
