@@ -103,6 +103,13 @@ test('used-phone buying precautions use the fixed query and link to the checklis
  assert.doesNotMatch(page,/買二手機有哪些注意事項？/);
 });
 
+test('used-phone inspection checklist uses the fixed query and links to the full guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機驗機清單",[^\n]+"\/guides\/used-phone-checklist", "查看完整二手機驗機清單"\]/);
+ assert.match(page,/請賣方解除 iCloud、Google 帳號及裝置管理，確認手機可以重置與重新啟用/);
+ assert.match(page,/記下已測、未測與異常項目/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
