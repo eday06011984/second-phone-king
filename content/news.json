@@ -7608,5 +7608,119 @@
     ],
     "publishedAt": "2026-11-29T09:18:49.661+08:00",
     "updatedAt": "2026-11-29T09:18:49.661+08:00"
+  },
+  {
+    "slug": "oneplus-nord-ce5-november-security-update-region-check",
+    "title": "OnePlus Nord CE5 推送十一月安全更新：跨區二手機先核對型號與韌體",
+    "category": "手機軟體",
+    "description": "OnePlus Nord CE5 在印度、歐洲與全球版分批推送 OxygenOS 16.0.5.1301；二手機升級前應先核對完整型號、地區韌體與帳號狀態。",
+    "sections": [
+      {
+        "heading": "三個地區版本分批收到安全修補",
+        "paragraphs": [
+          "OnePlus 於 11 月 26 日公告，Nord CE5 開始分批推送 OxygenOS 16.0.5.1301。印度版型號與版本為 CPH2717_16.0.5.1301(EX01)，歐洲及全球版則為 CPH2719_16.0.5.1301(EX01)。",
+          "官方變更紀錄只列出整合 2026 年 11 月 Android 安全修補，沒有宣稱新增其他功能。這是漸進式 OTA，先提供給少部分使用者，確認穩定後才擴大，因此同型號手機收到更新的時間也可能不同。"
+        ]
+      },
+      {
+        "heading": "二手機不能只看 Nord CE5 名稱",
+        "paragraphs": [
+          "編輯分析：印度版與歐洲／全球版的完整型號不同，購買二手 Nord CE5 時，應在系統資訊查看 CPH2717 或 CPH2719、目前組建編號及更新頁面，再判斷是否符合官方公告。",
+          "如果裝置曾跨區刷機、解鎖或修改系統，即使外觀與商品名稱相同，也可能影響 OTA、重設或後續維修。不要因為更新較晚就自行套用其他地區韌體；來源不明時，先保留版本畫面並向原廠支援確認。"
+        ]
+      },
+      {
+        "heading": "更新前備份，交機仍要清除帳號",
+        "paragraphs": [
+          "安裝前應備份照片、驗證器與通訊資料，並確認電量、可用空間與穩定網路。更新後可測試通話、行動數據、Wi‑Fi、藍牙、相機及常用 App，分辨軟體相容問題與硬體故障。",
+          "安全修補不代表裝置來源與所有權已完成驗證。二手機交機前仍須解除 Google 與 OnePlus 帳號、移除螢幕鎖、完成原廠重設並核對 IMEI，再由買方親自登入與檢查更新。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "OnePlus Community",
+        "url": "https://community.oneplus.com/thread/2267158192691609604",
+        "date": "2026-11-26"
+      }
+    ],
+    "publishedAt": "2026-11-30T09:55:00.702+08:00",
+    "updatedAt": "2026-11-30T09:55:00.702+08:00"
+  },
+  {
+    "slug": "mario-kart-world-version-1-9-switch2-update-check",
+    "title": "《Mario Kart World》1.9.0 新增八條賽道：二手 Switch 2 更新前先查版本",
+    "category": "遊戲主機",
+    "description": "Nintendo 為 Switch 2《Mario Kart World》推出 1.9.0 更新，加入八條賽道、兩條淘汰巡迴路線與重播功能；二手主機應先核對遊戲授權、容量與系統狀態。",
+    "sections": [
+      {
+        "heading": "八條混合賽道與兩條新巡迴路線",
+        "paragraphs": [
+          "Nintendo 於 11 月 25 日推出 Switch 2《Mario Kart World》Ver. 1.9.0。更新加入八條以既有賽道重新混合的路線，包括 Mario Bros. Circuit 2、DK Pass 2 與 Shy Guy Bazaar 2 等，部分路線會採不同方向或行進方式。",
+          "Knockout Tour 另增加 Feather Rally 與 Lucky Cat Rally 兩條路線；玩家至少完成一場 Knockout Tour 後才能使用。官方也表示，未來更新還會加入更多 Knockout Tour 路線。"
+        ]
+      },
+      {
+        "heading": "重播會自動淘汰較舊紀錄",
+        "paragraphs": [
+          "1.9.0 在選單加入 Replay 功能，可保存最近的比賽與對戰供玩家重新觀看。當保存數量超過上限時，系統會先刪除最舊的重播，重要片段仍應另外確認是否有可保留或匯出的方式。",
+          "這次公告說明的是遊戲更新內容，不等於主機系統、網路服務或所有地區商品方案同步變更。玩家應以主機實際顯示的遊戲版本與所在地區 Nintendo 帳號為準。"
+        ]
+      },
+      {
+        "heading": "買二手主機要分清實體卡與數位授權",
+        "paragraphs": [
+          "編輯分析：購入二手 Switch 2 時，應先確認《Mario Kart World》是隨附實體卡、可轉移的合法序號，還是綁定前任帳號的數位版。不能把主機畫面上曾下載過遊戲，直接視為遊戲授權會跟著交易。",
+          "驗收時可檢查系統與遊戲版本、可用儲存空間、Wi‑Fi、讀卡、控制器連線及線上服務。若需要重新下載更新，也要先確認帳號地區、網路與剩餘容量，避免交機後才發現無法取得遊戲或更新。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Nintendo",
+        "url": "https://www.nintendo.com/my/news/article/3BK01rLB2Xrpv9E9CWBudf",
+        "date": "2026-11-25"
+      }
+    ],
+    "publishedAt": "2026-11-30T09:55:00.702+08:00",
+    "updatedAt": "2026-11-30T09:55:00.702+08:00"
+  },
+  {
+    "slug": "galaxy-watch8-one-ui9-health-update-used-watch-check",
+    "title": "Galaxy Watch8 取得 One UI 9 Watch 健康功能：二手錶先查手機與 App 條件",
+    "category": "穿戴裝置",
+    "description": "Samsung 為 Galaxy Watch8 系列推送 One UI 9 Watch，加入 Vitals、Heart Health Score 等功能；二手錶使用前須核對手機、App、帳號及資料累積條件。",
+    "sections": [
+      {
+        "heading": "Watch8 系列加入四項健康與健身功能",
+        "paragraphs": [
+          "Samsung 於 11 月 24 日說明，Galaxy Watch8 與 Watch8 Classic 自 11 月 23 日起陸續收到 One UI 9 Watch，帶來 Vitals、Heart Health Score、Daily Cardio Load 與 Fitness Index，並更新 Samsung Health 的 Sleep Coaching。",
+          "Vitals 會在睡眠期間參考心率、心率變異度、呼吸率、皮膚溫度與血氧建立個人基準；Daily Cardio Load 則整理活動對心臟造成的負荷。官方同時提醒，功能與發布時間會依國家、型號、電信商及其他條件而異。"
+        ]
+      },
+      {
+        "heading": "功能需要相容手機、App 與累積資料",
+        "paragraphs": [
+          "部分功能需要 Android 11 以上的相容 Galaxy 手機、Samsung 帳號及指定版本的 Samsung Health 或 Samsung Health Monitor。Vitals 至少需要七晚睡眠資料，Daily Cardio Load 需要七天活動紀錄，官方建議持續配戴 28 天以提高準確度。",
+          "Fitness Index 還需要身體組成與最大攝氧量量測，加上活動及步數紀錄；新版 Sleep Coaching 則需要近 14 天內至少三天的睡眠資料。剛重設或剛換使用者的二手錶，不會立即產生完整的個人化結果。"
+        ]
+      },
+      {
+        "heading": "健康數據不是醫療診斷，二手錶先完成重設",
+        "paragraphs": [
+          "Samsung 明確說明相關功能不供診斷或治療疾病使用。編輯分析：穿戴裝置的分數適合觀察個人趨勢，不能拿前任使用者的數據證明手錶狀況，也不能用單一數字排除健康問題。",
+          "購買二手 Galaxy Watch8 時，應檢查感測器、螢幕、按鍵、震動、充電與電池，再確認前任 Samsung 帳號及行動網路方案已解除。配對自己的手機、更新手錶與 App 後，再重新累積個人基準。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Samsung Newsroom UK",
+        "url": "https://news.samsung.com/uk/samsung-expands-advanced-health-features-to-galaxy-watch8-series-with-one-ui-9-watch",
+        "date": "2026-11-24"
+      }
+    ],
+    "publishedAt": "2026-11-30T09:55:00.702+08:00",
+    "updatedAt": "2026-11-30T09:55:00.702+08:00"
   }
 ]
