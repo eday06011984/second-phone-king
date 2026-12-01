@@ -110,6 +110,14 @@ test('used-phone inspection checklist uses the fixed query and links to the full
  assert.match(page,/記下已測、未測與異常項目/);
 });
 
+test('used-phone battery answer uses the fixed query and links to the condition guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機電池健康度怎麼看",[^\n]+"\/guides\/battery-and-condition", "查看電池與機況檢查方法"\]/);
+ assert.match(page,/找不到百分比時不要自行推定/);
+ assert.match(page,/現場測試充電、耗電、發熱、突然關機與機身是否膨脹/);
+ assert.match(page,/未提供或無法驗證的資訊標示待確認/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
