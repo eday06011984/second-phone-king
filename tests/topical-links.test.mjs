@@ -118,6 +118,14 @@ test('used-phone battery answer uses the fixed query and links to the condition 
  assert.match(page,/未提供或無法驗證的資訊標示待確認/);
 });
 
+test('used-phone warranty answer uses the fixed query and links to the warranty guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機保固要注意什麼",[^\n]+"\/guides\/store-warranty", "查看保固確認清單"\]/);
+ assert.match(page,/先分清楚由原廠、賣家或第三方維修商負責/);
+ assert.match(page,/檢測、人工、零件、運送是否另收費/);
+ assert.match(page,/未提供的期限或項目標示待確認/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
