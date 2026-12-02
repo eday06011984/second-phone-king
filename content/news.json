@@ -7841,5 +7841,119 @@
     ],
     "publishedAt": "2026-12-01T09:23:53.645+08:00",
     "updatedAt": "2026-12-01T09:23:53.645+08:00"
+  },
+  {
+    "slug": "android17-december-update-used-phone-compatibility-check",
+    "title": "Android 17 十二月更新加入 Auracast 與安全工具：二手機先查支援條件",
+    "category": "手機軟體",
+    "description": "Google 公布 Android 17 十二月更新，加入更細緻的色彩設定、Auracast 語音廣播、安全選項與助聽器控制；二手機升級前仍要核對機型、地區與配件相容性。",
+    "sections": [
+      {
+        "heading": "Android 17 十二月更新帶來四類功能",
+        "paragraphs": [
+          "Google 於 2026 年 12 月 1 日公布 Android 17 十二月更新，內容包含更細緻的螢幕色相與強度設定、Auracast 語音廣播預覽、Advanced Protection 進階安全選項，以及鎖定畫面與 Gemini 的助聽器控制。官方表示更新自公告日起提供，並將在未來數月陸續推送至支援的手機與平板。",
+          "Auracast 功能可透過手機麥克風或有線耳機麥克風向附近裝置廣播語音，接收端需使用相容耳機、助聽裝置或 Android 手機。加入公開廣播時可使用 QR Code、NFC、快速設定或系統通知；連線後也能在裝置端顯示即時字幕與翻譯。"
+        ]
+      },
+      {
+        "heading": "安全功能不等於所有手機立即具備",
+        "paragraphs": [
+          "Advanced Protection 新增可選的 USB 保護，以及關閉不安全 Wi-Fi 自動重新連線等設定；使用者也能暫停保護三小時，之後系統會自動恢復。這些是官方公布的軟體功能，但實際選單、推送時間與可用範圍仍取決於支援機型與後續版本。",
+          "編輯分析：看到 Android 17 字樣，不代表任何同版本手機都會同時取得完整功能。二手機可能因品牌客製介面、電信商版本、地區韌體或硬體能力不同而延後或缺少部分項目，購買前應以該機型官方更新頁與手機內更新紀錄交叉確認。"
+        ]
+      },
+      {
+        "heading": "二手機與配件的實際檢查方式",
+        "paragraphs": [
+          "驗機時先記下完整型號、地區代碼、Android 版本與安全性更新日期，再確認系統更新頁能正常連線。若購買理由包含 Auracast 或助聽器控制，還要核對耳機、助聽裝置是否支援相關標準，不能只看手機已升級 Android 17。",
+          "更新前應先備份重要資料，並預留充足電量與儲存空間。若賣家宣稱某項新功能已可用，可要求現場開啟對應設定頁或與配件實際配對；這比只憑版本號、宣傳圖片或口頭說明更能降低跨區機與改機韌體的風險。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+        "date": "2026-12-01"
+      }
+    ],
+    "publishedAt": "2026-12-02T09:23:11.402+08:00",
+    "updatedAt": "2026-12-02T09:23:11.402+08:00"
+  },
+  {
+    "slug": "kirby-world-beyond-switch2-preorder-region-check",
+    "title": "《Kirby and the World Beyond》2027 年 3 月登上 Switch 2：預購先分清地區與配件",
+    "category": "遊戲主機",
+    "description": "Nintendo 公布《Kirby and the World Beyond》新預告與 2027 年 3 月 4 日上市資訊；跨區預購前應分清遊戲、Kirby 特仕 Joy-Con 2、帳號地區與保固。",
+    "sections": [
+      {
+        "heading": "Nintendo 公布新預告與上市日期",
+        "paragraphs": [
+          "Nintendo 美國官網於 2026 年 12 月 1 日公開《Kirby and the World Beyond》最新預告，展示更廣大的世界、強化後的複製能力、新舊敵人與 Titan Star Form。官方頁面標示遊戲將於 2027 年 3 月 4 日推出，平台為 Nintendo Switch 2。",
+          "同一頁面另外列出 Kirby Edition 的 Joy-Con 2 左右控制器組。遊戲本體與特仕控制器是不同商品，官方美國頁面的價格與預購入口也各自分開；其他地區的上市安排、售價與供貨仍應以當地 Nintendo 或授權通路公告為準。"
+        ]
+      },
+      {
+        "heading": "預購前先確認版本、帳號與商品內容",
+        "paragraphs": [
+          "編輯分析：跨區預購最容易混淆的是遊戲地區、Nintendo Account 地區、數位版授權與實體商品配送。預告片能確認遊戲內容方向，但不能代替台灣版的正式售價、語言、預載時間或退貨條件；這些資訊若尚未由當地通路公布，就不應自行推定。",
+          "如果購買的是實體版，應核對封面地區、語言標示、是否為完整卡匣，以及訂單是否只含遊戲。若購買特仕 Joy-Con 2，則應確認左右控制器、腕帶或其他配件是否列在商品內容中，避免把宣傳圖中的主機或遊戲誤認為套裝。"
+        ]
+      },
+      {
+        "heading": "二手 Switch 2 玩家要多做兩項檢查",
+        "paragraphs": [
+          "使用二手 Switch 2 的玩家，應先確認主機能正常登入自己的 Nintendo Account、連上 eShop，並更新至官方支援的系統版本。數位遊戲授權通常跟帳號與購買地區有關，不能把前任持有人的帳號或遊戲圖示視為可永久移轉。",
+          "控制器方面可測試搖桿、按鍵、無線連線與充電狀態，再確認特仕外觀是否有重貼膜或外殼替換痕跡。若預購商品要與二手主機搭配使用，先分開核對主機、遊戲與控制器三者的保固及退換貨條件，能避免把不同責任混在一起。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Nintendo of America",
+        "url": "https://www.nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond/",
+        "date": "2026-12-01"
+      }
+    ],
+    "publishedAt": "2026-12-02T09:23:11.402+08:00",
+    "updatedAt": "2026-12-02T09:23:11.402+08:00"
+  },
+  {
+    "slug": "nvidia-local-ai-systems-hardware-buying-check",
+    "title": "NVIDIA 擴大本機 AI 系統支援：買 AI 電腦先看記憶體與互連條件",
+    "category": "電腦硬體",
+    "description": "NVIDIA 更新 RTX Spark、DGX Spark 與本機 AI 生態，加入實驗性 Linux 支援並把 DGX Spark 叢集擴至八台；購機時不能只看 AI 標籤，還要核對記憶體、韌體與互連需求。",
+    "sections": [
+      {
+        "heading": "本機 AI 更新涵蓋執行環境、作業系統與叢集",
+        "paragraphs": [
+          "NVIDIA 於 2026 年 12 月 1 日公布本機 AI 系統更新，範圍涵蓋 RTX Spark、DGX Spark、DGX Station、OpenShell 與多個開放模型。OpenShell 以沙箱和使用者自訂安全政策限制代理程式權限，並將支援 Perplexity Portable Computer 與 ServiceNow Arc 等應用。",
+          "NVIDIA Sync Cluster Assistant 現可協助建立最多八台 DGX Spark 的叢集；官方說明四台可透過 ConnectX-7 線材直接互連，而八台配置需要網路交換器。這代表官方展示的多機效能不是單買一台電腦就能取得，硬體數量與網路架構必須一併計算。"
+        ]
+      },
+      {
+        "heading": "實驗性 Linux 支援仍有相容限制",
+        "paragraphs": [
+          "RTX Spark 系統新增 Ubuntu 與 Omarchy 的實驗性支援。NVIDIA 明確提醒目前體驗仍屬實驗性，實際相容性會依裝置與工作負載而異；安裝前需要確認硬體支援、完成 Windows Update 與韌體更新，部分 ASUS 機型還要透過 MyASUS 補充更新。",
+          "官方也提供保留 Windows 的安裝路徑與多種本機 AI 工具範例，但這不等於所有 RTX 電腦都能使用相同流程。編輯分析：購買新機或二手 AI 電腦前，應先以完整型號查官方相容清單，並確認賣家沒有以一般 GeForce 或「可跑 AI」的模糊說法代替實際平台支援。"
+        ]
+      },
+      {
+        "heading": "買 AI 電腦先把工作負載換成硬體條件",
+        "paragraphs": [
+          "本機模型能否順利執行，主要受模型大小、記憶體或 VRAM、量化方式、軟體框架與儲存容量影響。NVIDIA 的案例同時包含單機、雙機與八機配置，買家應先決定要做推論、微調、影像生成或多代理工作，再比對官方列出的硬體與互連需求。",
+          "二手機驗收可檢查 BIOS 與韌體版本、GPU 或加速器是否正確辨識、記憶體與儲存裝置健康狀態、外接網路介面及原廠還原功能。若賣家以特定模型的展示速度作為賣點，也應要求說明模型版本、量化設定與實際使用的機器數量，避免把多機叢集結果當成單機保證。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+        "date": "2026-12-01"
+      }
+    ],
+    "publishedAt": "2026-12-02T09:23:11.402+08:00",
+    "updatedAt": "2026-12-02T09:23:11.402+08:00"
   }
 ]
