@@ -126,6 +126,14 @@ test('used-phone warranty answer uses the fixed query and links to the warranty 
  assert.match(page,/未提供的期限或項目標示待確認/);
 });
 
+test('used-phone grade answer uses the fixed query and separates grade from condition',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機 A 級 B 級差在哪",[^\n]+"\/guides\/battery-and-condition", "查看成色、電池與機況核對方法"\]/);
+ assert.match(page,/沒有全市場一致的成色、功能或電池門檻/);
+ assert.match(page,/不能因為標示 A 級就推定電池較好或從未維修/);
+ assert.match(page,/未提供的項目標示待確認/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');

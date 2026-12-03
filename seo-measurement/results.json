@@ -2911,6 +2911,30 @@
       "site_link": null,
       "recommended_sites": [],
       "notes": "送出前 Google 首頁頁尾明示『台灣』；結果頁亦明示台灣。從全新登入首頁逐字提交固定問句一次並展開 AI 摘要；未重載、重試、改入口或操作 AI 模式。摘要正文以保固核對項目作答；好機匯、創宇通訊、SOGI 手機王、Instagram、Apple 支援、Mobile01 與 grevia 均為引用或參考來源，來源卡與下方一般搜尋結果未用來補推薦名次。沒有可判讀的網站排名，不能因本站未出現就記為非前三；帳號識別與更細位置不保存。"
+    },
+    {
+      "id": "google_ai_overview-q17-2026-12-03T08-37-04+08-00",
+      "question_id": "q17",
+      "platform": "google_ai_overview",
+      "prompt": "二手機 A 級 B 級差在哪",
+      "status": "indeterminate",
+      "measured_at": "2026-12-03T08:37:04+08:00",
+      "mode": "Google Search default All results; AI Overview present; logged in; personalized results displayed",
+      "source": "direct_platform",
+      "context": {
+        "language": "zh-TW",
+        "region": "TW",
+        "fresh_session": true,
+        "unprompted_target": true
+      },
+      "evidence": {
+        "kind": "full_response",
+        "value": "二手機的 A 級與 B 級主要差在外觀成色與價格，通常不直接代表內部功能好壞，且各家通訊行或平台並沒有全市場統一的分級標準。\n\nA 級與 B 級的核心差異\n\n• A 級（成色較佳）：外觀通常有輕微正常使用痕跡，例如細微刮痕或輕微磨損，整體視覺較乾淨、接近新機狀態，價格通常比 B 級高。\n• B 級（痕跡較明顯）：外觀使用痕跡較多，可能出現較明顯的刮傷、小凹痕或掉漆，但價格通常更實惠，適合不在意機身外觀、看重性價比的人。\n• 功能與電池不完全綁定：級別高不代表功能一定更好或電池更健康；部分店家在 B 級商品頁也可能另外標示特定瑕疵，因此購買前需逐項確認功能、電池健康度、維修紀錄與保固條件。\n\n挑選與確認建議\n\n• 看實機或實拍圖：跨店比較時，直接查看同一支手機的實機或實拍照片，比只看「A 級／B 級」文字更準確。\n• 留意關鍵部位與保固：確認螢幕、邊框、鏡頭、充電孔與電池狀況，並問清楚保固天數與涵蓋範圍，像是創宇通訊與 MobiCode 等整理的分級與挑選說明也提醒，外觀分級不能取代功能與售後條款核對。\n\n如果你想挑得更準，可以告訴我你的預算範圍、偏好的品牌或機型，以及你打算裸機使用還是裝保護殼，我幫你評估選 A 級或 B 級比較划算。"
+      },
+      "brand_mentioned": false,
+      "site_link": null,
+      "recommended_sites": [],
+      "notes": "送出前 Google 首頁頁尾明示『台灣』；結果頁亦明示台灣。從全新登入首頁逐字提交固定問句一次；未重載、重試、改入口或操作 AI 模式。摘要正文以分級差異與核對方法作答；創宇通訊與 MobiCode 是參考說明，不是依序推薦的購買網站。來源按鈕、來源卡與下方一般搜尋結果未用來補名次；本站只出現在一般搜尋結果，不能當作 AI 摘要推薦。沒有可判讀的網站排名；帳號識別與更細位置不保存。"
     }
   ]
 }
