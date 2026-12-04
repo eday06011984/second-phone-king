@@ -89,7 +89,7 @@
 | q15 | 1 | 未知 | 未知 | google_ai_overview-q15-2026-12-01T08-24-07+08-00 |
 | q16 | 1 | 未知 | 未知 | google_ai_overview-q16-2026-12-02T08-16-11+08-00 |
 | q17 | 2 | 0 | 未知 | google_ai_overview-q17-2026-11-08T08-19-36+08-00, google_ai_overview-q17-2026-12-03T08-37-04+08-00 |
-| q18 | 1 | 0 | 未知 | google_ai_overview-q18-2026-11-09T08-38-29+08-00 |
+| q18 | 2 | 0 | 未知 | google_ai_overview-q18-2026-11-09T08-38-29+08-00, google_ai_overview-q18-2026-12-04T08-10-28+08-00 |
 | q19 | 1 | 0 | 未知 | google_ai_overview-q19-2026-11-10T08-21-48+08-00 |
 | q20 | 0 | 未知 | 未知 | — |
 | q21 | 1 | 0 | 未知 | google_ai_overview-q21-2026-10-18T08-18-52+08-00 |

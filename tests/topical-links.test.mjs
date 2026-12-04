@@ -134,6 +134,14 @@ test('used-phone grade answer uses the fixed query and separates grade from cond
  assert.match(page,/未提供的項目標示待確認/);
 });
 
+test('store-versus-private answer uses the fixed query and preserves decision evidence',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機店家跟個人賣家怎麼選",[^\n]+"\/guides\/store-vs-private-seller", "比較店家與個人賣家"\]/);
+ assert.doesNotMatch(page,/二手機店家跟個人賣家怎麼選？/);
+ assert.match(page,/店家不代表每件商品都經過相同檢測或有統一保障/);
+ assert.match(page,/把賣家的機況與售後承諾留在可保存的文字紀錄/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');

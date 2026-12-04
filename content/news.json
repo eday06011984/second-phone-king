@@ -7955,5 +7955,119 @@
     ],
     "publishedAt": "2026-12-02T09:23:11.402+08:00",
     "updatedAt": "2026-12-02T09:23:11.402+08:00"
+  },
+  {
+    "slug": "sony-camera-verify-used-camera-compatibility-check",
+    "title": "Sony Camera Verify 開放攝影師驗證影像來源：買二手相機先查相容機型",
+    "category": "相機與影像",
+    "description": "Sony 推出 Camera Verify，讓攝影師分享靜態影像的拍攝來源、編輯摘要與簽發者資訊；二手相機買家仍需核對相容機型、數位簽章授權與服務限制。",
+    "sections": [
+      {
+        "heading": "Camera Verify 把影像來源資訊做成網頁報告",
+        "paragraphs": [
+          "Sony Electronics 於 2026 年 12 月 2 日推出 Camera Verify，攝影師可為相容相機拍攝且帶有數位簽章的靜態影像建立網頁驗證報告。報告可呈現影像由相容 Sony 相機拍攝、編輯摘要與簽發者等資訊，並以網址隨作品一同分享。",
+          "系統也能利用拍攝當下的 3D 深度資訊，協助判斷鏡頭前是否為立體主體，而不是螢幕或印刷照片。Sony 同時強調，驗證結果不保證照片內容本身就是事實；演算法在部分拍攝條件下也可能無法作出判定。"
+        ]
+      },
+      {
+        "heading": "服務不是只靠機身更新就能使用",
+        "paragraphs": [
+          "官方說明 Camera Verify 目前支援 JPEG 與 RAW（ARW）靜態影像，不支援影片。使用者需要相容機型、付費的靜態影像數位簽章升級授權，以及 Camera Verify 註冊；服務本身另有免費與付費方案，實際費用、地區供應與條件應以 Sony 當地頁面為準。",
+          "截至公告時，相容機型包含部分 Alpha 與 Cinema Line 相機，例如 Alpha 1 II、Alpha 9 III、Alpha 7R V、Alpha 7 IV、FX3 與 FX30。編輯分析：相機能正常拍照，不代表一定具備數位簽章或 Camera Verify 支援，型號、韌體與授權三項都要分開確認。"
+        ]
+      },
+      {
+        "heading": "二手相機驗收應多看韌體與授權狀態",
+        "paragraphs": [
+          "購買二手 Sony 相機時，可先核對完整型號與韌體版本，測試記憶卡寫入、RAW 檔案、時間設定與原廠帳號相關功能，再查官方最新相容清單。若賣家以影像驗證能力作為賣點，應要求展示由該機身產生的簽章與報告流程，而不是只看一張別台相機建立的範例。",
+          "數位簽章授權與 Camera Verify 方案可能涉及帳號、地區與持續付費，不能把前任持有人的訂閱視為可永久移轉。來源驗證也只是提供拍攝與編輯脈絡，不能取代內容查證；購入相機後仍應保留原始檔、正確時間與自己的授權紀錄。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Sony Electronics",
+        "url": "https://sony.mediaroom.com/2026-12-02-Sony-Electronics-Expands-Its-Camera-Authenticity-Solution-to-Photographers",
+        "date": "2026-12-02"
+      }
+    ],
+    "publishedAt": "2026-12-03T09:51:26.919+08:00",
+    "updatedAt": "2026-12-03T09:51:26.919+08:00"
+  },
+  {
+    "slug": "garmin-december-watch-edge-update-used-device-check",
+    "title": "Garmin 手錶與 Edge 推送免費更新：買二手穿戴裝置先對相容清單",
+    "category": "穿戴裝置",
+    "description": "Garmin 為部分智慧手錶與 Edge 自行車碼表推出免費更新，加入狗狗活動、地圖顯示與騎乘連線功能；二手買家應核對型號、配對手機與更新能力。",
+    "sections": [
+      {
+        "heading": "更新涵蓋手錶與自行車碼表",
+        "paragraphs": [
+          "Garmin 於 2026 年 12 月 1 日公布部分智慧手錶與 Edge 自行車碼表的免費軟體更新。手錶端加入狗狗資料與遛狗活動類型，並在部分機型提供更易閱讀、強調步道與路徑的地圖設計。",
+          "官方列出的手錶範圍包括 Venu 4、vívoactive 6、fēnix 8、fēnix 9、Forerunner 170、570 與 970 等系列，但各功能只會出現在對應的相容裝置。公告中的系列名稱不能代替完整機型與地區版本確認。"
+        ]
+      },
+      {
+        "heading": "Edge 新功能仍依手機與配件條件",
+        "paragraphs": [
+          "相容 Edge 裝置新增資料欄位替換、GroupRide 強化、Garmin Messenger 文字訊息與 Pin Drop Navigation 等功能。從 Android 手機的 Google Maps 傳送地點到 Edge，以及在碼表上交換訊息，仍需要相容手機、Garmin Connect 或相關 App 與支援的裝置組合。",
+          "手錶與自行車碼表也加入新的 Garmin Cycling Coach 計畫。官方表示更新已開始推送，可透過裝置自動更新並與 Garmin Connect 同步，或使用 Garmin Express；功能到達時間與清單仍應以各機型的更新說明為準。"
+        ]
+      },
+      {
+        "heading": "二手裝置先測同步與帳號解除",
+        "paragraphs": [
+          "編輯分析：二手 Garmin 裝置的價值不只在硬體外觀，能否連上自己的帳號、同步 App、取得更新與正常定位同樣重要。驗收時應要求前任持有人解除帳號關聯並重設裝置，再用自己的手機完成藍牙配對、Garmin Connect 同步與韌體查詢。",
+          "手錶可檢查觸控或按鍵、心率感測、充電接點與電池續航；Edge 則可再測 GPS、支架、USB 連接與感測器配對。若購買理由是某項新功能，最好先在 Garmin 的逐機型相容表確認，而不是把同系列或外觀相近的版本視為相同。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Garmin Newsroom",
+        "url": "https://www.garmin.com/en-US/newsroom/press-release/sports-fitness/garmin-unveils-feature-updates-for-select-smartwatches-and-cycling-computers/",
+        "date": "2026-12-01"
+      }
+    ],
+    "publishedAt": "2026-12-03T09:51:26.919+08:00",
+    "updatedAt": "2026-12-03T09:51:26.919+08:00"
+  },
+  {
+    "slug": "xbox-retail-console-devkit-fsr-update-used-console-check",
+    "title": "Xbox 零售主機可啟用開發模式並支援 FSR 4.1.2：二手主機先分清玩家與開發用途",
+    "category": "遊戲主機",
+    "description": "Xbox 公布開發工具更新，包含 FSR 4.1.2、零售主機開發模式與 Playtest；一般玩家與二手買家應分清開發資格、效能支援與主機帳號狀態。",
+    "sections": [
+      {
+        "heading": "Xbox 更新遊戲開發與顯示工具",
+        "paragraphs": [
+          "Xbox 於 2026 年 12 月 2 日公布一系列開發平台更新。AMD FSR 4.1.2 與 Lite 版本已可供 Xbox 遊戲開發使用，GDK 也加入新的實驗性著色器編譯後端；Xbox 同時提供 PC 端的預編譯著色器交付工具，目標是改善畫面呈現與載入流程。",
+          "這些能力首先是提供給開發者的工具，不代表所有現有遊戲會立刻自動提升畫質或效能。玩家實際看到的效果仍取決於遊戲是否採用、開發者的設定、主機型號、顯示器條件與後續遊戲更新。"
+        ]
+      },
+      {
+        "heading": "零售主機開發模式有資格與流程限制",
+        "paragraphs": [
+          "加入 ID@Xbox 計畫的開發者現在可把既有零售 Xbox 主機啟用為開發套件，不必先申請專用開發硬體。官方也移除前置概念審核，並推出新的文件、命令列工具、遠端工具與 Playtest，後者可讓開發者向最多一萬名 PC 與 Xbox 玩家分享私人測試版本。",
+          "零售主機可啟用開發模式，不等於一般帳號可直接取得未公開遊戲、繞過商店或永久提升主機規格。開發者仍需符合 ID@Xbox、身分、法律、安全與發行驗證等條件；二手交易中所謂的『開發機』描述也不能取代官方資格。"
+        ]
+      },
+      {
+        "heading": "二手 Xbox 驗收重點仍是帳號與正常模式",
+        "paragraphs": [
+          "編輯分析：一般買家驗收二手 Xbox 時，應優先確認主機已登出前任持有人的帳號、完成原廠重設，能以自己的 Microsoft 帳號登入商店、下載遊戲並進入正常零售模式。若主機曾啟用開發設定，也應確認可以回到一般使用狀態，不要把特殊畫面或限制誤當成硬體故障。",
+          "測試時可檢查 HDMI 顯示、網路、儲存空間、光碟機（如適用）、控制器連線與系統更新。若賣家以 FSR 或開發模式宣稱效能更高，應要求指出支援的具體遊戲與官方文件；平台開發工具本身不是單台二手主機的效能保證。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+        "date": "2026-12-02"
+      }
+    ],
+    "publishedAt": "2026-12-03T09:51:26.919+08:00",
+    "updatedAt": "2026-12-03T09:51:26.919+08:00"
   }
 ]
