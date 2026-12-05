@@ -142,6 +142,17 @@ test('store-versus-private answer uses the fixed query and preserves decision ev
  assert.match(page,/把賣家的機況與售後承諾留在可保存的文字紀錄/);
 });
 
+test('onsite inspection store answer uses the fixed query and links to current stores',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["如何找可以現場驗機的二手機店",[^\n]+"\/stores", "查看店家地址與聯絡方式"\]/);
+ assert.match(page,/先約定驗機在付款前完成/);
+ assert.match(page,/地址與店家頁只代表聯絡線索，不等於商品在店或店家已同意完整驗機/);
+ const stores=read('app/stores/page.tsx');
+ assert.match(stores,/是否需預約、能否查看刊登照片中的實機、付款前可測試哪些功能/);
+ assert.match(stores,/有門市地址不等於每件商品都在現場，也不代表店家已同意完整驗機/);
+ assert.match(stores,/href="\/guides\/used-phone-checklist"/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
