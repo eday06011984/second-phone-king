@@ -8297,5 +8297,119 @@
     ],
     "publishedAt": "2026-12-05T09:09:39.238+08:00",
     "updatedAt": "2026-12-05T09:09:39.238+08:00"
+  },
+  {
+    "slug": "xbox-holiday-accessories-compatibility-used-buying-check",
+    "title": "Xbox 年末配件清單加入 Nano 控制器與擴充卡：購買前先查平台與保固",
+    "category": "3C 配件",
+    "description": "Xbox 官方整理控制器、耳機、充電座與儲存擴充卡等年末配件；買新品或二手配件時，仍要核對主機世代、連線方式、容量與地區保固。",
+    "sections": [
+      {
+        "heading": "官方公布了哪些配件資訊",
+        "paragraphs": [
+          "Xbox Wire 於 12 月 4 日發布年末配件指南，內容包含 Xbox Design Lab 特別版控制器、體積更小的 Xbox Nano Controller、Designed for Xbox 25 週年系列，以及耳機、充電座與儲存擴充卡等產品。官方同時提醒，部分商品由合作品牌供應，銷售通路與搭配活動各有條件。",
+          "其中，官方將 Xbox Nano Controller 描述為目前最小的 Xbox 控制器；SanDisk Optimus GX C50 儲存擴充卡則標示最高 2TB，並可利用 Xbox Velocity Architecture 直接執行相容遊戲。這些是來源頁列出的產品資訊，本文未進行操控、音訊、續航或讀寫速度測試。"
+        ]
+      },
+      {
+        "heading": "配件名稱相近，不代表相容範圍相同",
+        "paragraphs": [
+          "編輯分析：選購前應先把「Xbox 主機專用」、「可跨 Xbox、PC 或手機」與「僅特定連線模式支援」分開核對。控制器、耳機及充電設備即使外觀或品牌相近，也可能使用不同的無線協定、接收器、連接埠或韌體，不能只看 Designed for Xbox 標誌就推定所有裝置都能使用。",
+          "儲存配件更要確認完整型號與主機支援方式。一般 USB 外接儲存與專用擴充卡的用途不一定相同；買家應查閱主機及配件的官方支援頁，確認能否直接執行遊戲、可用容量、格式化需求與帳號搬移方式。"
+        ]
+      },
+      {
+        "heading": "買二手控制器與耳機的交機檢查",
+        "paragraphs": [
+          "購買二手控制器時，可逐一測試搖桿中心值、扳機、按鍵、配對與有線連接，並確認電池、接收器、線材及可替換零件是否齊全。耳機則可檢查左右聲道、麥克風、充電、藍牙與低延遲連線；測試結果應以實際交易品為準。",
+          "跨境或限量配件還要問清楚購買證明、保固地區與維修方式。官方年末指南只能證明產品與活動資訊，不代表台灣每一通路都有相同供貨、贈品或售後條件；若店家宣稱有會員或 Game Pass 回饋，應把適用資格及期限寫進交易確認。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
+        "date": "2026-12-04"
+      }
+    ],
+    "publishedAt": "2026-12-06T09:48:22.063+08:00",
+    "updatedAt": "2026-12-06T09:48:22.063+08:00"
+  },
+  {
+    "slug": "android-december-drop-tap-share-used-phone-check",
+    "title": "Android 12 月功能更新擴大碰觸分享：二手機先核對機型、版本與地區",
+    "category": "手機軟體",
+    "description": "Google 公布 Android 12 月功能更新，加入碰觸分享、相片影片製作及家庭管理等功能；二手機買家不能只看 Android 版本，還要查完整機型與地區支援。",
+    "sections": [
+      {
+        "heading": "Android 12 月功能更新的七項重點",
+        "paragraphs": [
+          "Google 於 12 月 1 日公布 December Android Drop，列出碰觸兩支相容手機分享照片等內容、Android Auto 的 Gemini 語音協助、Ask Family Link、Family Hub、Google Photos 影片製作、Gboard 手語轉文字及 3D 表情符號等七項功能。各項功能的推出範圍並不完全相同。",
+          "官方表示，碰觸分享正從 Pixel 擴大至 Xiaomi 17 與 18 Pro 系列、OPPO Find X10 系列及 motorola signature 27，Samsung 支援則仍在後續名單；Android Auto 的 Gemini 功能需要 Android 11 以上且受地區限制，手語轉文字與 3D 表情符號也只支援部分裝置。"
+        ]
+      },
+      {
+        "heading": "同樣是 Android 手機，實際功能可能不同",
+        "paragraphs": [
+          "編輯分析：購買二手機時，不能把「已升級 Android 17」直接等同於具備本次公告的全部功能。晶片、NFC 或近距離分享硬體、Google Play 系統更新、地區與語言，都可能影響可用項目；最可靠的方法是在交易機上核對完整型號、系統版本與功能選單。",
+          "若賣家把碰觸分享或 Gemini 功能列為賣點，可請對方在已清除個人資料的狀態下示範，或提供官方相容清單。Samsung 尚未列入目前碰觸分享支援時，就不應以「之後會支援」替某台二手機加價，未來更新也不等於現貨功能。"
+        ]
+      },
+      {
+        "heading": "更新與交機前的隱私檢查",
+        "paragraphs": [
+          "碰觸分享、家庭位置、電子郵件摘要與相片影片製作都會接觸個人內容或帳號資料。使用者應從系統設定與官方 App 啟用功能，逐項檢查分享對象、位置權限、相片存取及家庭群組成員，不要為了測試功能而保留前使用者帳號。",
+          "二手機交機前應完成 Google 帳號移除、裝置重設與系統更新，再由買家以自己的帳號設定。若功能未出現，先查官方支援條件與更新進度，不要下載來源不明的安裝包；本文整理的是官方公告與購機檢查建議，並非對個別手機的相容性保證。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Google Blog",
+        "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+        "date": "2026-12-01"
+      }
+    ],
+    "publishedAt": "2026-12-06T09:48:22.063+08:00",
+    "updatedAt": "2026-12-06T09:48:22.063+08:00"
+  },
+  {
+    "slug": "spotify-wrapped-2026-used-phone-account-privacy-check",
+    "title": "Spotify Wrapped 2026 上線：換二手機前先處理帳號、下載來源與隱私",
+    "category": "App 與服務",
+    "description": "Spotify 公布 2026 Wrapped 新功能，免費與 Premium 使用者可在多數市場查看年度回顧；換機時應從官方商店更新 App，並清除舊手機帳號與下載內容。",
+    "sections": [
+      {
+        "heading": "2026 Wrapped 如何開啟",
+        "paragraphs": [
+          "Spotify 於 12 月 2 日宣布 2026 Wrapped 上線，官方表示免費及 Premium 使用者可在 Spotify 提供服務的多數市場使用。使用者需先把 iOS 或 Android App 更新至最新版本，再從首頁上方的 Wrapped 區域或搜尋「2026 Wrapped」進入。",
+          "今年新增 Intro Track、Sound Status、Top Playlists、Listening Place、Audio Twin 與 Time Machine 等回顧內容，並擴充 Listening Receipts、Top Song Journey、Audiobooks Summary 及可在 24 小時內加入的 Wrapped Party。這些內容來自帳號的年度收聽紀錄，不代表所有帳號會看到完全相同的卡片。"
+        ]
+      },
+      {
+        "heading": "看不到回顧時，先排除版本與帳號問題",
+        "paragraphs": [
+          "編輯分析：Wrapped 沒有出現時，應先確認登入的是平常使用的 Spotify 帳號、App 已從 Apple App Store 或 Google Play 更新，並檢查所在地區是否支援。不要透過要求 Spotify 密碼的第三方網頁產生回顧，也不要把帳號驗證碼交給陌生人。",
+          "年度回顧呈現的是 Spotify 依帳號紀錄整理的內容，不等同於手機本身保存的完整播放歷史。換手機不必為了保留 Wrapped 而複製不明檔案；只要帳號及服務仍可正常使用，新手機登入後再從官方入口查看即可。"
+        ]
+      },
+      {
+        "heading": "賣出舊手機前清除離線內容與登入狀態",
+        "paragraphs": [
+          "準備出售舊手機時，可先確認播放清單與追蹤內容已同步，再登出 Spotify、移除離線下載並檢查系統中的儲存空間。接著移除 Apple ID 或 Google 帳號、關閉裝置尋找功能並完成原廠重設，不能只刪除 Spotify App 就交機。",
+          "如果曾在共用裝置登入，應從帳號安全設定檢查登入狀態並更新必要的密碼。分享 Wrapped 卡片前，也可查看圖片是否包含不想公開的帳號名稱、收聽習慣或其他個人資訊；本文沒有存取或分析任何使用者的 Spotify 資料。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Spotify Newsroom",
+        "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+        "date": "2026-12-02"
+      }
+    ],
+    "publishedAt": "2026-12-06T09:48:22.063+08:00",
+    "updatedAt": "2026-12-06T09:48:22.063+08:00"
   }
 ]
