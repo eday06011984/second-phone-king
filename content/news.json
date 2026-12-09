@@ -8639,5 +8639,134 @@
     ],
     "publishedAt": "2026-12-08T09:56:14.624+08:00",
     "updatedAt": "2026-12-08T09:56:14.624+08:00"
+  },
+  {
+    "slug": "iqoo-16-series-malaysia-region-network-used-phone-check",
+    "title": "iQOO 16 系列登上馬來西亞官網：跨區買機先查頻段、系統與保固",
+    "category": "手機新品",
+    "description": "iQOO 16 與 16s 已出現在馬來西亞官方產品及預購頁面；台灣消費者評估跨區購買時，不能只比較效能與電池，還要核對網路、系統及保固。",
+    "sections": [
+      {
+        "heading": "官方資訊：兩款手機規格與定位不同",
+        "paragraphs": [
+          "iQOO 馬來西亞官方頁面已列出 iQOO 16 與 iQOO 16s。iQOO 16 採用 Snapdragon 8 Elite Extreme Gen 6、2K 165Hz AMOLED 螢幕、8300mAh 典型容量電池與最高 100W 充電，提供 12GB 或 16GB 記憶體版本；官方規格也標示 Android 17、OriginOS 7、雙 nano SIM、NFC 及 IP68、IP69 防護等級。",
+          "iQOO 16s 則採用 Snapdragon 8s Gen 4，官方頁面列出 8GB 或 12GB 記憶體、256GB 儲存空間、Android 17、OriginOS 7 與 IP68、IP69。馬來西亞官方商店顯示兩款產品的預購及出貨安排，但這些資訊屬於當地市場，不能直接視為台灣上市或台灣售後承諾。"
+        ]
+      },
+      {
+        "heading": "跨區購買：完整型號比處理器名稱更重要",
+        "paragraphs": [
+          "官方規格頁列出各自支援的 4G、5G 頻段與軟體版本。跨區購買前應把完整型號、頻段、SIM 配置、語言、系統服務及充電器規格逐項核對，不能只因晶片名稱或儲存容量相同，就推定使用體驗與台灣版本一致。",
+          "保固、螢幕保護或預購贈品通常受購買地區與活動條款限制。台灣買家若透過代購或二手管道取得馬來西亞版本，應先確認保固受理地點、維修零件、退換貨方式與稅費，並要求賣家清楚標示來源及型號。"
+        ]
+      },
+      {
+        "heading": "編輯分析：大電池與高瓦數不等於實際續航保證",
+        "paragraphs": [
+          "8300mAh 與 100W 是 iQOO 16 官方標示的典型容量及最高充電功率，不代表每種使用情境都有相同續航或充電速度。實際表現仍受螢幕設定、網路環境、溫度、充電協議及電池老化影響，本文沒有進行實機測試。",
+          "日後若在二手市場看到這兩款手機，除了外觀與效能，也要檢查電池狀況、USB 連接埠、螢幕高更新率、相機、指紋辨識及系統更新。賣家若只提供系列名稱而不提供型號與系統畫面，資訊仍不足以判斷是否適合在台灣使用。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "iQOO Malaysia－iQOO 16",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16",
+        "date": "2026-12-08"
+      },
+      {
+        "name": "iQOO Malaysia－iQOO 16s",
+        "url": "https://www.iqoo.com/my/products/param/iqoo-16s",
+        "date": "2026-12-08"
+      },
+      {
+        "name": "vivo Malaysia Official E-Store",
+        "url": "https://shop.vivo.com/my/products/phone/",
+        "date": "2026-12-08"
+      },
+      {
+        "name": "The Star－iQOO 16 Series Malaysia launch",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/iqoo-16-series-launches-from-rm3199-features-50-megapixel-cameras",
+        "date": "2026-12-08"
+      }
+    ],
+    "publishedAt": "2026-12-09T09:21:39.181+08:00",
+    "updatedAt": "2026-12-09T09:21:39.181+08:00"
+  },
+  {
+    "slug": "windows-11-kb5135566-used-laptop-update-backup-check",
+    "title": "Windows 11 12 月安全更新上線：二手筆電更新前先備份並核對版本",
+    "category": "筆電與系統",
+    "description": "Microsoft 發布 Windows 11 KB5135566 安全更新，涵蓋 24H2、25H2 與 26H2；二手筆電安裝前應先核對版本、備份資料並留意官方已知問題。",
+    "sections": [
+      {
+        "heading": "官方資訊：安全更新涵蓋三個 Windows 11 版本",
+        "paragraphs": [
+          "Microsoft 於 2026 年 12 月 8 日發布 KB5135566，適用 Windows 11 24H2、25H2 與 26H2，對應 OS 組建 26100.10248、26200.10248 與 26300.10248。更新包含安全性與品質改善，並會透過 Windows Update 及適用的企業更新管道提供。",
+          "官方變更內容包括擴大新 Secure Boot 憑證的裝置投放資料、修正部分舊版 PxHlpa64.sys 驅動程式在啟用 VBS 時可能造成反覆重新啟動或進入修復畫面的問題，以及處理部分含特殊尺寸影像文件的列印失敗。"
+        ]
+      },
+      {
+        "heading": "安裝前：先確認版本、空間與重要檔案",
+        "paragraphs": [
+          "購買二手 Windows 筆電後，先到「設定／系統／關於」確認 Windows 版本，再於 Windows Update 檢查更新。若裝置仍停留在較舊版本、更新反覆失敗或儲存空間不足，應先釐清原因，不要直接下載來源不明的更新包或驅動程式。",
+          "安裝累積更新前應備份重要資料並保持電源穩定。Microsoft 的手動安裝說明對不同版本與架構列出前置更新及安裝順序；一般使用者若沒有離線維護需求，優先使用內建 Windows Update，避免混用不相符的 x64、Arm64 或舊版套件。"
+        ]
+      },
+      {
+        "heading": "已知問題：不能把更新成功等同所有軟體都相容",
+        "paragraphs": [
+          "Microsoft 已列出 Autodesk Desktop Connector 的已知問題：部分裝置更新後，同步較大新版雲端檔案時可能出現內容無法讀取，官方仍在調查。會使用 Revit 或相關工作流程的使用者，安裝前應先閱讀最新說明並保留可還原的備份。",
+          "編輯分析認為，二手筆電的更新能力是判斷剩餘使用價值的重要項目，但不能只看一次更新是否完成。還要確認 BIOS、儲存裝置健康度、驅動程式來源及主要軟體相容性；本文未測試個別機型，也不代表每台電腦都會遇到官方列出的問題。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Support－KB5135566",
+        "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+        "date": "2026-12-08"
+      }
+    ],
+    "publishedAt": "2026-12-09T09:21:39.181+08:00",
+    "updatedAt": "2026-12-09T09:21:39.181+08:00"
+  },
+  {
+    "slug": "playstation-portal-child-cloud-streaming-used-device-check",
+    "title": "PlayStation Portal 更新支援兒童帳號雲端串流：買二手裝置先查會員與地區",
+    "category": "遊戲主機",
+    "description": "PlayStation Portal 系統更新加入兒童帳號雲端串流、重新設計的快捷選單與更多輔助功能；二手買家仍要分清硬體、帳號與 PS Plus 會員資格。",
+    "sections": [
+      {
+        "heading": "官方資訊：更新擴大兒童帳號與家庭管理功能",
+        "paragraphs": [
+          "Sony Interactive Entertainment 於 2026 年 12 月 7 日宣布，PlayStation Portal 系統軟體更新開始全球推出。符合條件的兒童帳號若具有 PlayStation Plus Premium 會員資格，可在 Portal 上透過 Cloud Streaming 遊玩支援的 PS5 遊戲，家長監護設定則由 PlayStation Family App 管理。",
+          "更新也加入重新設計的快捷選單、遊玩時間查看與延長申請、依年齡隱藏不適合內容，以及更多畫面的放大文字與螢幕閱讀器支援。螢幕觸控板操作也可改用長按啟動，使用者仍能切回原本的雙擊方式。"
+        ]
+      },
+      {
+        "heading": "買二手 Portal：會員與雲端遊戲不能算進硬體",
+        "paragraphs": [
+          "雲端串流功能需要符合條件的 PlayStation 帳號與 PS Plus Premium，支援遊戲會隨時間及地區變動。二手賣家目前能使用的會員、雲端遊戲庫或家庭設定，不會因硬體轉手而自動移轉給買家，交易時應把裝置本體與數位權利分開計算。",
+          "交機前應由賣家移除帳號與個人資料，買家再用自己的帳號完成設定及更新。若商品宣稱可直接串流特定遊戲，應要求說明所需會員、地區與遊戲資格，不要把賣家帳號仍登入的暫時狀態當成永久功能。"
+        ]
+      },
+      {
+        "heading": "網路與硬體檢查：更新功能不會改善所有連線問題",
+        "paragraphs": [
+          "官方說明指出，PlayStation Portal 使用時至少需要 5Mbps Wi-Fi，較佳體驗建議 15Mbps 以上；實際品質仍會受網路環境影響。購買二手裝置時，可在自己的 Wi-Fi 與帳號下測試按鍵、搖桿、觸控、螢幕、喇叭、充電及連線穩定性。",
+          "編輯分析認為，這次更新提高家庭使用與輔助操作的便利性，但不代表任何地區、帳號或網路都能使用相同功能。本文沒有實機測試，也不能以官方功能清單取代個別裝置驗機與會員條款確認。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
+        "date": "2026-12-07"
+      }
+    ],
+    "publishedAt": "2026-12-09T09:21:39.181+08:00",
+    "updatedAt": "2026-12-09T09:21:39.181+08:00"
   }
 ]
