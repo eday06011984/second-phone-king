@@ -8768,5 +8768,124 @@
     ],
     "publishedAt": "2026-12-09T09:21:39.181+08:00",
     "updatedAt": "2026-12-09T09:21:39.181+08:00"
+  },
+  {
+    "slug": "samsung-p7-wanderer-magnetic-ssd-phone-compatibility-check",
+    "title": "Samsung P7 Wanderer 磁吸行動 SSD 開賣：手機外接錄影先查介面與固定方式",
+    "category": "3C 配件",
+    "description": "Samsung 在德國推出 P7 Wanderer 磁吸行動 SSD，主打 USB4、輕薄機身與手機拍攝；跨區購買前仍應核對主機介面、磁吸配件與保固。",
+    "sections": [
+      {
+        "heading": "官方資訊：磁吸設計鎖定手機影像工作",
+        "paragraphs": [
+          "Samsung 德國於 2026 年 12 月 8 日宣布 P7 Wanderer Portable SSD 上市，提供 1TB、2TB 與 4TB 容量。產品採 USB4 Gen 3×2 介面，官方標示最高循序讀取 4,000MB/s；1TB 版本最高循序寫入 3,700MB/s，2TB 與 4TB 版本最高 3,800MB/s。這些數字來自受控條件下的內部測試，實際速度會受手機、電腦、線材、檔案與散熱影響。",
+          "P7 Wanderer 厚度 6.1mm、重量約 83g，內建磁鐵可固定在相容裝置或配件上，再以短線連接。官方同時提醒，磁吸需要相容裝置或保護殼；外觀能吸附並不代表手機一定支援 USB4 速度、外接錄影格式或供電需求。"
+        ]
+      },
+      {
+        "heading": "購買前：先查主機、線材與錄影 App",
+        "paragraphs": [
+          "若要用手機直接錄製到外接 SSD，應先查手機完整型號、USB 規格、作業系統與相機 App 是否支援外接儲存。USB4 向下相容不代表在 USB 3 或更舊介面上仍可達到標示速度；線材也必須支援所需傳輸率，不能只看接頭同為 USB-C。",
+          "固定方式同樣要實際核對。相機模組位置、保護殼厚度、磁吸環與短線彎折都可能影響握持及鏡頭。購買前可先確認 SSD 吸附後是否遮擋鏡頭、麥克風或散熱區，並為重要素材保留第二份備份，不要把單一外接碟視為永久保存。"
+        ]
+      },
+      {
+        "heading": "二手與跨區判斷：規格相近不等於同一款",
+        "paragraphs": [
+          "Samsung 先前已推出一般版 P7；P7 Wanderer 的機身尺寸、重量與磁吸定位不同。二手交易時應確認完整產品名稱、容量與型號，不要只憑「P7」或最高速度判定是 Wanderer。官方資料列出 AES 256 位元硬體加密、最高 2 公尺受控跌落測試與五年有限保固，但物理損壞不等於都在保固範圍內。",
+          "編輯分析認為，這類配件的價值在於減少手機拍攝時的線材與固定負擔，而不是單純追求跑分。台灣跨區購買還要核對容量是否已在當地供貨、售後受理地點、保固條款與稅費；本文未進行速度、發熱或跌落實測。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Samsung Newsroom Deutschland－PSSD P7 Wanderer",
+        "url": "https://news.samsung.com/de/speicher-fur-grose-visionen-samsung-prasentiert-die-pssd-p7-wanderer-fur-mobile-content-creatorinnen",
+        "date": "2026-12-08"
+      },
+      {
+        "name": "Samsung－P9 and P7 USB4 Portable SSDs",
+        "url": "https://www.samsung.com/ae/news/local/samsung-showcases-p9-and-p7-ssds-featuring-usb4-at-gamescom-2026/",
+        "date": "2026-08-29"
+      }
+    ],
+    "publishedAt": "2026-12-10T09:53:35.440+08:00",
+    "updatedAt": "2026-12-10T09:53:35.440+08:00"
+  },
+  {
+    "slug": "zelda-tears-kingdom-version-1-5-switch2-used-console-update-check",
+    "title": "《薩爾達傳說 王國之淚》1.5.0 更新：Switch 2 新增泰文，二手主機先查版本",
+    "category": "遊戲主機",
+    "description": "Nintendo 為《薩爾達傳說 王國之淚》推出 1.5.0 更新，Switch 2 版新增泰文文字；二手玩家更新前應核對遊戲版本、空間與帳號內容。",
+    "sections": [
+      {
+        "heading": "官方資訊：1.5.0 針對 Switch 2 新增泰文文字",
+        "paragraphs": [
+          "Nintendo 於 2026 年 12 月 9 日發布《薩爾達傳說 王國之淚》Ver. 1.5.0。官方變更紀錄只列出 Switch 2 遊玩時新增泰文文字支援；把主機語言設為「泰文／英文」後，遊戲文字會顯示泰文。由於遊戲沒有泰文語音，實際語音仍依遊戲內選項設定。",
+          "官方說明指出，下載更新不會刪除既有存檔。主機連上網路並開啟自動軟體更新時可自動下載；也可以在 HOME 選單選取遊戲圖示、按加號或減號查看目前版本，再透過網路手動更新。"
+        ]
+      },
+      {
+        "heading": "二手驗機：遊戲、更新與數位權利要分開",
+        "paragraphs": [
+          "購買二手 Switch 或 Switch 2 時，應確認交易包含的是實體卡匣、主機本體，還是賣家帳號內的數位遊戲。數位購買權與帳號綁定，不能因主機轉手就當成永久附贈；交機前應由賣家移除自己的帳號與個人資料，買家再用自己的帳號完成設定。",
+          "若商品宣稱已更新到 1.5.0，可在 HOME 選單直接查看版本，但這只能證明當下軟體狀態。買家仍要測試卡匣讀取、儲存空間、Wi-Fi、控制器、充電與顯示輸出，並確認日後可以正常連線取得更新。"
+        ]
+      },
+      {
+        "heading": "編輯分析：語言更新不等於所有版本都有相同變更",
+        "paragraphs": [
+          "這次官方列出的新功能明確限定在 Switch 2 遊玩情境，不能把泰文支援延伸解讀為原版 Switch 也新增相同內容，或推定更新帶來未公布的效能改善。不同地區的商店、遊戲版本與追加內容仍應依官方頁面及實際帳號核對。",
+          "對中文使用者而言，1.5.0 未必改變日常遊玩，但它提醒二手交易不能只看主機外觀。能否更新、帳號是否乾淨、存檔如何備份，以及遊戲與主機版本是否相符，都是驗機的一部分；本文沒有實機測試更新前後差異。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Nintendo UK Support－How to Update The Legend of Zelda: Tears of the Kingdom",
+        "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-The-Legend-of-Zelda-Tears-of-the-Kingdom-2388231.html",
+        "date": "2026-12-09"
+      }
+    ],
+    "publishedAt": "2026-12-10T09:53:35.440+08:00",
+    "updatedAt": "2026-12-10T09:53:35.440+08:00"
+  },
+  {
+    "slug": "windows-pc-gaming-asd-auto-sr-used-laptop-hardware-check",
+    "title": "Windows PC 遊戲擴大 ASD 與 Auto SR：買二手電競筆電先查支援條件",
+    "category": "筆電與系統",
+    "description": "Microsoft 整理 2026 年 Windows PC 遊戲更新，ASD、Auto SR 與 Xbox 模式支援範圍擴大；二手電競筆電仍要核對硬體、遊戲及地區。",
+    "sections": [
+      {
+        "heading": "官方資訊：ASD 擴至多家圖形平台",
+        "paragraphs": [
+          "Microsoft 於 2026 年 12 月 9 日表示，Advanced Shader Delivery（ASD）已從 ROG Xbox Ally 擴至採用 AMD、Intel、NVIDIA 與 Qualcomm 圖形方案的 Windows PC。ASD 會在下載遊戲時一併提供預先編譯的著色器，目標是縮短首次啟動等待並減少卡頓，之後也規劃從 Microsoft Store 與 Xbox PC App 擴展至 Epic Games Store 和 Steam。",
+          "Microsoft 表示，《Gears of War: E-Day》與《Forza Horizon 6》在官方情境下首次載入最高可快 10 倍，但同一篇文章也明確註明結果會因裝置、設定與其他因素而異。這不是所有遊戲、所有顯示晶片或所有二手電腦都能得到相同幅度的保證。"
+        ]
+      },
+      {
+        "heading": "Auto SR 與 Xbox 模式都有適用範圍",
+        "paragraphs": [
+          "Auto Super Resolution 已在部分 ROG Xbox Ally 與 Copilot+ PC 上脫離預覽，支援平台包含特定 AMD Ryzen AI、Intel Core Ultra Series 3 搭配 Arc B390，以及 Snapdragon X2 系列裝置。Microsoft 也把控制器導向的 Xbox 模式帶到更多 Windows 筆電、桌機與平板，但官方仍標示只在部分市場提供。",
+          "使用者不能只因電腦具備 Windows 11、NPU 或獨立顯示卡，就推定支援全部功能。購買前應查完整處理器、顯示晶片、Windows 組建、驅動程式、遊戲及商店版本，並以 Microsoft 與遊戲發行商的相容清單為準。"
+        ]
+      },
+      {
+        "heading": "二手電競筆電：先看穩定性，再看功能標籤",
+        "paragraphs": [
+          "ASD 與 Auto SR 能否使用，取決於軟硬體組合；它們也不能修復老化電池、積塵散熱、損壞風扇或不穩定的 SSD。驗機時應實際檢查溫度、風扇噪音、充電、螢幕、鍵盤、連接埠、儲存健康度與長時間負載，不要只看賣家提供的短時間跑分。",
+          "編輯分析認為，這些平台更新提高既有硬體的可用性，但買二手電競筆電仍應把官方支援條件與機器實際狀況分開評估。文章中的效能數字來自 Microsoft 指定測試，不是本站實測，也不應直接換算成任何未列出的遊戲表現。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Windows Experience Blog－Windows PC gaming in 2026",
+        "url": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+        "date": "2026-12-09"
+      }
+    ],
+    "publishedAt": "2026-12-10T09:53:35.440+08:00",
+    "updatedAt": "2026-12-10T09:53:35.440+08:00"
   }
 ]
