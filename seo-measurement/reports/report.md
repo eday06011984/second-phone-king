@@ -81,15 +81,15 @@
 | q07 | 0 | 未知 | 未知 | — |
 | q08 | 1 | 0 | 未知 | google_ai_overview-q08-2026-10-30T08-52-53+08-00 |
 | q09 | 1 | 0 | 未知 | google_ai_overview-q09-2026-10-31T08-28-42+08-00 |
-| q10 | 0 | 未知 | 未知 | — |
-| q11 | 0 | 未知 | 未知 | — |
-| q12 | 1 | 0 | 未知 | google_ai_overview-q12-2026-10-09T08-25-49+08-00 |
-| q13 | 2 | 0 | 未知 | google_ai_overview-q13-2026-10-10T08-38-40+08-00, google_ai_overview-q13-2026-11-04T08-53-02+08-00 |
+| q10 | 1 | 0 | 未知 | google_ai_overview-q10-2026-11-26T08-45-47+08-00 |
+| q11 | 1 | 0 | 未知 | google_ai_overview-q11-2026-11-27T08-46-38+08-00 |
+| q12 | 2 | 0 | 未知 | google_ai_overview-q12-2026-10-09T08-25-49+08-00, google_ai_overview-q12-2026-11-28T08-10-44+08-00 |
+| q13 | 3 | 0 | 未知 | google_ai_overview-q13-2026-10-10T08-38-40+08-00, google_ai_overview-q13-2026-11-04T08-53-02+08-00, google_ai_overview-q13-2026-11-29T08-39-16+08-00 |
 | q14 | 1 | 0 | 未知 | google_ai_overview-q14-2026-10-11T08-43-07+08-00 |
-| q15 | 0 | 未知 | 未知 | — |
-| q16 | 0 | 未知 | 未知 | — |
-| q17 | 1 | 0 | 未知 | google_ai_overview-q17-2026-11-08T08-19-36+08-00 |
-| q18 | 1 | 0 | 未知 | google_ai_overview-q18-2026-11-09T08-38-29+08-00 |
+| q15 | 1 | 未知 | 未知 | google_ai_overview-q15-2026-12-01T08-24-07+08-00 |
+| q16 | 1 | 未知 | 未知 | google_ai_overview-q16-2026-12-02T08-16-11+08-00 |
+| q17 | 2 | 0 | 未知 | google_ai_overview-q17-2026-11-08T08-19-36+08-00, google_ai_overview-q17-2026-12-03T08-37-04+08-00 |
+| q18 | 2 | 0 | 未知 | google_ai_overview-q18-2026-11-09T08-38-29+08-00, google_ai_overview-q18-2026-12-04T08-10-28+08-00 |
 | q19 | 1 | 0 | 未知 | google_ai_overview-q19-2026-11-10T08-21-48+08-00 |
 | q20 | 0 | 未知 | 未知 | — |
 | q21 | 1 | 0 | 未知 | google_ai_overview-q21-2026-10-18T08-18-52+08-00 |

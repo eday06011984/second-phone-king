@@ -72,6 +72,87 @@ test('used-phone platform answer links directly to current listings',()=>{
  assert.match(page,/平台被推薦、商品數量多或有搜尋功能，不代表每件手機都由平台檢測/);
 });
 
+test('used iPhone buying answer links directly to Apple listings',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手 iPhone 哪裡買？","先從可篩選 Apple 品牌的實際刊登建立候選清單[^\n]+"\/brands\/Apple", "查看二手 iPhone 刊登"\]/);
+});
+
+test('used iPhone price answer links directly to the comparison guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手 iPhone 價格怎麼比較？",[^\n]+"\/guides\/compare-used-phone-prices", "閱讀 iPhone 價格比較方法"\]/);
+ assert.match(page,/店家刊登價、個人賣價、回收／舊換新價和實際成交價用途不同，不能混在一起/);
+});
+
+test('Samsung buying answer links directly to Samsung listings',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["Samsung 二手機哪裡買？",[^\n]+"\/brands\/Samsung", "查看 Samsung 二手機刊登"\]/);
+ assert.match(page,/若為 Z 系列，再檢查摺疊處與轉軸/);
+ assert.match(page,/確認 Google、Samsung 帳號與裝置管理已解除/);
+});
+
+test('used-phone selection answer links directly to the inspection checklist',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機怎麼挑？",[^\n]+"\/guides\/used-phone-checklist", "開啟二手機挑選與驗機清單"\]/);
+ assert.match(page,/確認前機主已解除 iCloud 或 Google 帳號且手機可正常重置/);
+});
+
+test('used-phone buying precautions use the fixed query and link to the checklist',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["買二手機注意事項",[^\n]+"\/guides\/used-phone-checklist", "開啟購買注意事項與驗機清單"\]/);
+ assert.match(page,/請賣方解除 iCloud、Google 帳號及裝置管理並確認可正常重置/);
+ assert.doesNotMatch(page,/買二手機有哪些注意事項？/);
+});
+
+test('used-phone inspection checklist uses the fixed query and links to the full guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機驗機清單",[^\n]+"\/guides\/used-phone-checklist", "查看完整二手機驗機清單"\]/);
+ assert.match(page,/請賣方解除 iCloud、Google 帳號及裝置管理，確認手機可以重置與重新啟用/);
+ assert.match(page,/記下已測、未測與異常項目/);
+});
+
+test('used-phone battery answer uses the fixed query and links to the condition guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機電池健康度怎麼看",[^\n]+"\/guides\/battery-and-condition", "查看電池與機況檢查方法"\]/);
+ assert.match(page,/找不到百分比時不要自行推定/);
+ assert.match(page,/現場測試充電、耗電、發熱、突然關機與機身是否膨脹/);
+ assert.match(page,/未提供或無法驗證的資訊標示待確認/);
+});
+
+test('used-phone warranty answer uses the fixed query and links to the warranty guide',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機保固要注意什麼",[^\n]+"\/guides\/store-warranty", "查看保固確認清單"\]/);
+ assert.match(page,/先分清楚由原廠、賣家或第三方維修商負責/);
+ assert.match(page,/檢測、人工、零件、運送是否另收費/);
+ assert.match(page,/未提供的期限或項目標示待確認/);
+});
+
+test('used-phone grade answer uses the fixed query and separates grade from condition',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機 A 級 B 級差在哪",[^\n]+"\/guides\/battery-and-condition", "查看成色、電池與機況核對方法"\]/);
+ assert.match(page,/沒有全市場一致的成色、功能或電池門檻/);
+ assert.match(page,/不能因為標示 A 級就推定電池較好或從未維修/);
+ assert.match(page,/未提供的項目標示待確認/);
+});
+
+test('store-versus-private answer uses the fixed query and preserves decision evidence',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機店家跟個人賣家怎麼選",[^\n]+"\/guides\/store-vs-private-seller", "比較店家與個人賣家"\]/);
+ assert.doesNotMatch(page,/二手機店家跟個人賣家怎麼選？/);
+ assert.match(page,/店家不代表每件商品都經過相同檢測或有統一保障/);
+ assert.match(page,/把賣家的機況與售後承諾留在可保存的文字紀錄/);
+});
+
+test('onsite inspection store answer uses the fixed query and links to current stores',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["如何找可以現場驗機的二手機店",[^\n]+"\/stores", "查看店家地址與聯絡方式"\]/);
+ assert.match(page,/先約定驗機在付款前完成/);
+ assert.match(page,/地址與店家頁只代表聯絡線索，不等於商品在店或店家已同意完整驗機/);
+ const stores=read('app/stores/page.tsx');
+ assert.match(stores,/是否需預約、能否查看刊登照片中的實機、付款前可測試哪些功能/);
+ assert.match(stores,/有門市地址不等於每件商品都在現場，也不代表店家已同意完整驗機/);
+ assert.match(stores,/href="\/guides\/used-phone-checklist"/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
