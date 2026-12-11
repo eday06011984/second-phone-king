@@ -16,14 +16,19 @@ const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const FRESH_AGE_MS = 48 * 60 * 60 * 1000;
 
 // Keep the site tightly focused on phones, mobile software, accessories and the used-phone buying market.
-const MOBILE_TERMS = /\b(iphone|ios|ipad|airpods|galaxy|pixel|android|smartphone|phone|mobile|foldable|wear os|one ui|camera|battery|charging|charger|usb-c|bluetooth|5g|esim|sim|app store|play store)\b/i;
-const MOBILE_TERMS_ZH = /(手機|智慧型手機|二手機|中古機|蘋果手機|安卓|摺疊機|相機|電池|充電|充電器|行動裝置|行動通訊|耳機|穿戴|系統更新)/i;
-const OFF_TOPIC = /\b(appliance|refrigerator|washer|dishwasher|oven|tv|television|monitor|projector|signage|semiconductor|foundry|memory chip|ai ran|network infrastructure|base station)\b/i;
+// A candidate must be about a phone, tablet or wearable. Generic tech words
+// (bluetooth, battery, camera, charging) alone are not enough: an Xbox
+// controller or a smart-home hub can mention Bluetooth and still be off-topic.
+const PHONE_TERMS = /\b(iphone|ios|ipad|airpods|galaxy|pixel|android|smartphone|phone|mobile|foldable|wear os|one ui|esim|usb-c)\b/i;
+const PHONE_TERMS_ZH = /(手機|智慧型手機|二手機|中古機|蘋果手機|安卓|摺疊機|行動裝置|行動通訊|穿戴|耳機)/i;
+const OFF_TOPIC = /\b(xbox|playstation|nintendo|nintendo switch|switch 2|windows|geforce|rtx|dlss|steam|appliance|refrigerator|washer|dishwasher|oven|television|projector|signage|semiconductor|foundry|memory chip|ai ran|network infrastructure|base station)\b/i;
+const OFF_TOPIC_ZH = /(遊戲主機|智慧家庭|筆電|桌機|顯卡|任天堂)/i;
 
 function isMobileRelevant(item) {
   const text = `${item.title} ${item.description}`;
-  if (OFF_TOPIC.test(text) && !MOBILE_TERMS.test(text) && !MOBILE_TERMS_ZH.test(text)) return false;
-  return MOBILE_TERMS.test(text) || MOBILE_TERMS_ZH.test(text);
+  if (!PHONE_TERMS.test(text) && !PHONE_TERMS_ZH.test(text)) return false;
+  if (OFF_TOPIC.test(text) || OFF_TOPIC_ZH.test(text)) return false;
+  return true;
 }
 
 // Prefer manufacturer / platform announcements. Add another verified RSS/Atom
