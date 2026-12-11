@@ -153,6 +153,52 @@ test('onsite inspection store answer uses the fixed query and links to current s
  assert.match(stores,/href="\/guides\/used-phone-checklist"/);
 });
 
+test('free listing answer uses the fixed query and states the current scope',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機免費刊登平台",[^\n]+"\/join", "了解店家免費刊登方案"\]/);
+ assert.match(page,/本站不是個人賣家的刊登方案/);
+ assert.match(page,/免費是指目前的刊登費/);
+ assert.match(page,/成交或金流費、提領、運送與加值曝光/);
+ assert.doesNotMatch(page,/通訊行可以免費刊登二手機嗎？/);
+});
+
+test('store listing guide uses the fixed merchant query and links to the seller dashboard',()=>{
+ const page=read('app/join/page.tsx');
+ assert.match(page,/<h2>通訊行如何刊登二手機<\/h2>/);
+ assert.doesNotMatch(page,/通訊行如何刊登二手機？依後台完成三步驟/);
+ assert.match(page,/依店家後台完成三步驟；刊登前先準備門市公開資料、單支手機的真實機況與實拍照片/);
+ assert.match(page,/<a href="\/seller">店家後台<\/a>/);
+ assert.match(page,/電池健康度不知道可留空，不要填猜測數字/);
+});
+
+test('store exposure guide uses the fixed query and verifiable sharing links',()=>{
+ const page=read('app/join/page.tsx');
+ assert.match(page,/<h2>二手機店家如何增加網路曝光<\/h2>/);
+ assert.doesNotMatch(page,/二手機店家如何增加網路曝光？先整理真實資料與分享入口/);
+ assert.match(page,/先整理真實資料與分享入口。先刊登有現貨、資訊完整的商品/);
+ assert.match(page,/<a href="\/stores">店家列表<\/a>/);
+ assert.match(page,/不把曝光、點擊、詢問或到店其中一項直接當成成交/);
+ assert.match(page,/href="https:\/\/support\.google\.com\/business\/answer\/3474122\?hl=zh-Hant"/);
+});
+
+test('store warranty comparison answer uses the fixed query and safe fields',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["哪裡可以比較二手機店家保固",[^\n]+"\/guides\/store-warranty", "建立店家保固比較表"\]/);
+ assert.match(page,/保固提供者、起算日與期限、承保項目、排除條件、檢測／人工／零件／運送費/);
+ assert.match(page,/沒有提供的欄位標示待確認/);
+ assert.match(page,/不是全市場保固排名，也不替所有店家提供統一保固/);
+});
+
+test('seller question answer uses the fixed query and preserves safe verification fields',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機購買前要問賣家什麼",[^\n]+"\/guides\/used-phone-checklist", "查看提問與驗機清單"\]/);
+ assert.match(page,/手機來源與購買證明/);
+ assert.match(page,/完整識別碼留到面交或交機時核對，避免公開傳送/);
+ assert.match(page,/電池、摔落或進水、維修與零件更換、各項功能、帳號或裝置管理限制/);
+ assert.match(page,/沒有提供的資料標示待確認/);
+ assert.match(page,/口頭說明請留在可保存的商品或交易紀錄/);
+});
+
 
 test('keyboard navigation bypasses the shared header and focuses a unique main landmark',()=>{
  const layout=read('app/layout.tsx');
