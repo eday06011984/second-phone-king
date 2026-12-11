@@ -107,6 +107,12 @@ test("unedited English feed is only a deduplicated candidate, never an article",
   assert.equal(JSON.stringify(archive), before);
   assert.throws(() => prepareReviewedPublication(archive, candidates, { reviewed: true, now }), /raw feed candidates/);
 });
+test("off-topic tech without a phone term is not a candidate", async () => {
+  const archive = base();
+  const offTopic = `<rss><channel><item><title>New Xbox controller with Bluetooth</title><description>Pairs over Bluetooth and lasts longer on a charge.</description><link>https://example.com/xbox-controller</link><pubDate>Sun, 04 Oct 2026 02:00:00 GMT</pubDate></item><item><title>Smart home hub update</title><description>New hub improves Bluetooth range for lights.</description><link>https://example.com/hub</link><pubDate>Sun, 04 Oct 2026 02:00:00 GMT</pubDate></item></channel></rss>`;
+  const result = await collectCandidates(archive, { now, fetchFeed: async () => ({ ok: true, text: async () => offTopic }) });
+  assert.deepEqual(result.candidates, []);
+});
 test("feed failures and full quota leave the archive unchanged", async () => {
   const archive = base(); const before = JSON.stringify(archive);
   const failed = await collectCandidates(archive, { now, fetchFeed: async () => { throw new Error("offline"); } });
