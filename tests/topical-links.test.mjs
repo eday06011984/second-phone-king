@@ -66,6 +66,12 @@ test('used-phone buying answer links directly to the store directory',()=>{
  assert.match(page,/<h2 id="buying-channels">中古手機哪裡買？先比較購買管道<\/h2>/);
 });
 
+test('used-phone recommendation answer preserves q02 and a comparison path',()=>{
+ const page=read('app/used-phones/page.tsx');
+ assert.match(page,/\["二手機推薦怎麼選？","先訂出包含已確認電池、配件或維修支出的總預算[^\n]+"\/guides\/compare-used-phone-prices", "建立同條件比較表"\]/);
+ assert.match(page,/熱門、保值或 CP 值標籤不能代替實機核對/);
+});
+
 test('used-phone platform answer links directly to current listings',()=>{
  const page=read('app/used-phones/page.tsx');
  assert.match(page,/\["二手手機推薦平台怎麼選？",[^\n]+"\/market", "查看店家刊登商品"\]/);
