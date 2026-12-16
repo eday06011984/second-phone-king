@@ -33,6 +33,7 @@ export default async function Page(){
       <p>建立候選名單時，不把搜尋排序、星等或評論數視為平台認證；用相同欄位比較地址、實際交易對象、指定商品、驗機範圍、總費用、付款方式及書面保固，缺少資料就標示待確認。</p>
       <p>保存店家頁網址與查詢日期；地址、電話、營業時間與服務可能變動，出發前仍要從店家最新公開資訊或直接聯絡重新核對，不沿用搜尋摘要中的舊資料。</p>
       <p className="muted">店家資料與商品由刊登者自行提供；有門市地址不等於每件商品都在現場。二手機王提供資訊媒合，不代收款，也不為所有商品提供統一保固。</p>
+      <p style={{marginTop:16}}><a className="btn" href="/join">店家免費上架申請</a>　<a className="btn light" href="/sell">賣手機估價申請</a></p>
       <a className="news-read" href="/guides/used-phone-checklist">開啟現場驗機清單 →</a>　
       <a className="news-read" href="/guides/store-warranty">查看保固確認清單 →</a>　
       <a className="news-read" href="/guides/store-vs-private-seller">比較店家與個人賣家 →</a>
