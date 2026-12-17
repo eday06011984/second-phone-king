@@ -36,7 +36,8 @@ export default async function Page(){
       <p style={{marginTop:16}}><a className="btn" href="/join">店家免費上架申請</a>　<a className="btn light" href="/sell">賣手機估價申請</a></p>
       <a className="news-read" href="/guides/used-phone-checklist">開啟現場驗機清單 →</a>　
       <a className="news-read" href="/guides/store-warranty">查看保固確認清單 →</a>　
-      <a className="news-read" href="/guides/store-vs-private-seller">比較店家與個人賣家 →</a>
+      <a className="news-read" href="/guides/store-vs-private-seller">比較店家與個人賣家 →</a>　
+      <a className="news-read" href="/kaohsiung">高雄買二手機？先看高雄專頁 →</a>
     </section>
     {rows.length?<div className="storelist">{rows.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
       <span className="badge">{r.city}</span>
