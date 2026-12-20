@@ -11,6 +11,9 @@ export const metadata={
 
 type StoreSummary={id:string;name:string;city:string;address:string};
 
+const CITY_ORDER=["基隆市","台北市","新北市","桃園市","新竹市","新竹縣","苗栗縣","台中市","彰化縣","南投縣","雲林縣","嘉義市","嘉義縣","台南市","高雄市","屏東縣","宜蘭縣","花蓮縣","台東縣","澎湖縣","金門縣","連江縣"];
+const seedCities=CITY_ORDER.filter(c=>unclaimedSeedStores.some(s=>s.city===c));
+
 export default async function Page(){
   let rows:StoreSummary[];
   try{
@@ -40,18 +43,25 @@ export default async function Page(){
       <a className="news-read" href="/guides/store-vs-private-seller">比較店家與個人賣家 →</a>　
       <a className="news-read" href="/kaohsiung">高雄買二手機？先看高雄專頁 →</a>
     </section>
+    {rows.length>0&&<><h2 style={{marginTop:24}}>已刊登店家</h2>
     <div className="storelist">{rows.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
       <span className="badge">{r.city}</span>
       <h2 style={{marginTop:15}}>{r.name}</h2>
       <p>{r.address}</p>
       <span className="arrow">查看店家商品 →</span>
-    </a>)}{unclaimedSeedStores.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
-      <span className="badge">{r.city} {r.district}</span> <span className="badge">尚未認領</span>
-      <h2 style={{marginTop:15}}>{r.name}</h2>
-      <p>{r.address}</p>
-      <p className="muted">{r.services.join("、")}</p>
-      <span className="arrow">查看店家資訊 →</span>
-    </a>)}</div>
+    </a>)}</div></>}
+    <h2 style={{marginTop:24}}>各縣市店家（尚未認領）</h2>
+    <p>{seedCities.map(c=><span key={c}><a className="news-read" href={`#seed-${c}`}>{c}</a>　</span>)}</p>
+    {seedCities.map(c=><section key={c} id={`seed-${c}`}>
+      <h3 style={{marginTop:20}}>{c}二手機店家</h3>
+      <div className="storelist">{unclaimedSeedStores.filter(r=>r.city===c).map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
+        <span className="badge">{r.city} {r.district}</span> <span className="badge">尚未認領</span>
+        <h2 style={{marginTop:15}}>{r.name}</h2>
+        <p>{r.address}</p>
+        <p className="muted">{r.services.join("、")}</p>
+        <span className="arrow">查看店家資訊 →</span>
+      </a>)}</div>
+    </section>)}
     <p className="muted">標示「尚未認領」的店家頁，資料由公開資訊整理，待店家確認，不代表平台認證或合作關係。店家可透過<a href="/join" style={{color:"#1649e8",fontWeight:700}}>店家加入頁</a>認領此頁、刊登手機，或聯絡我們修正／移除資料。</p>
   </>;
 }
