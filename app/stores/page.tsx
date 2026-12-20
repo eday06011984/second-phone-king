@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-html-link-for-pages -- Use native navigation: the deployed Vinext Link prefetch throws at runtime. */
 import {db} from "@/lib/market";
+import {seedStores} from "@/lib/seed-stores";
 
 export const dynamic="force-dynamic";
 export const metadata={
@@ -39,15 +40,18 @@ export default async function Page(){
       <a className="news-read" href="/guides/store-vs-private-seller">比較店家與個人賣家 →</a>　
       <a className="news-read" href="/kaohsiung">高雄買二手機？先看高雄專頁 →</a>
     </section>
-    {rows.length?<div className="storelist">{rows.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
+    <div className="storelist">{rows.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
       <span className="badge">{r.city}</span>
       <h2 style={{marginTop:15}}>{r.name}</h2>
       <p>{r.address}</p>
       <span className="arrow">查看店家商品 →</span>
-    </a>)}</div>:<div className="empty" style={{marginBottom:35}}>
-      <h2>首批店家招募中</h2>
-      <p>建立店家頁，讓買家找到你的商品與門市。</p>
-      <a className="btn" href="/seller">免費加入</a>
-    </div>}
+    </a>)}{seedStores.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
+      <span className="badge">{r.city} {r.district}</span> <span className="badge">尚未認領</span>
+      <h2 style={{marginTop:15}}>{r.name}</h2>
+      <p>{r.address}</p>
+      <p className="muted">{r.services.join("、")}</p>
+      <span className="arrow">查看店家資訊 →</span>
+    </a>)}</div>
+    <p className="muted">標示「尚未認領」的店家頁，資料由公開資訊整理，待店家確認，不代表平台認證或合作關係。店家可透過<a href="/join" style={{color:"#1649e8",fontWeight:700}}>店家加入頁</a>認領此頁、刊登手機，或聯絡我們修正／移除資料。</p>
   </>;
 }
