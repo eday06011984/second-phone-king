@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-html-link-for-pages -- Use native navigation: the deployed Vinext Link prefetch throws at runtime. */
 import {db} from "@/lib/market";
-import {seedStores} from "@/lib/seed-stores";
+import {unclaimedSeedStores} from "@/lib/seed-stores";
 
 export const dynamic="force-dynamic";
 export const metadata={
@@ -45,7 +45,7 @@ export default async function Page(){
       <h2 style={{marginTop:15}}>{r.name}</h2>
       <p>{r.address}</p>
       <span className="arrow">查看店家商品 →</span>
-    </a>)}{seedStores.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
+    </a>)}{unclaimedSeedStores.map(r=><a className="panel" href={`/stores/${r.id}`} key={r.id}>
       <span className="badge">{r.city} {r.district}</span> <span className="badge">尚未認領</span>
       <h2 style={{marginTop:15}}>{r.name}</h2>
       <p>{r.address}</p>
