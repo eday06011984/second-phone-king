@@ -9460,5 +9460,124 @@
     ],
     "publishedAt": "2026-12-21T10:07:22.336+08:00",
     "updatedAt": "2026-12-21T10:07:22.336+08:00"
+  },
+  {
+    "slug": "ios-27-3-1-mobilebackup-security-fix-used-iphone-check",
+    "title": "iOS 27.3.1 修補備份漏洞：蘋果稱舊版可能曾遭針對性攻擊，二手 iPhone 先更新",
+    "category": "資安與更新",
+    "description": "Apple 於 12 月 21 日推出 iOS 27.3.1 與 iPadOS 27.3.1，修補 MobileBackup 處理惡意 SQLite 資料庫時可能導致任意程式碼執行的漏洞；蘋果表示，iOS 27.3 之前的版本可能曾在針對特定個人的高度複雜攻擊中被利用。",
+    "sections": [
+      {
+        "heading": "備份漏洞是這次更新的重點",
+        "paragraphs": [
+          "MacRumors 於 12 月 21 日引述 Apple 的安全支援文件報導，iOS 27.3.1 與 iPadOS 27.3.1 修補了 MobileBackup 的一項漏洞：若裝置處理經惡意製作的 SQLite 資料庫，可能導致任意程式碼執行。Apple 的修法是限制備份過程中處理 SQLite 資料庫的資料夾範圍。",
+          "Apple 表示，已得知有報告指出，這項問題可能曾在針對特定個人的極高度複雜攻擊中被利用，受影響的是 iOS 27.3 之前的版本。漏洞由 OpenAI 與多倫多大學 Citizen Lab 的研究人員通報。報導同時指出，攻擊看似僅鎖定少數特定目標，但一般使用者仍應儘快更新。"
+        ]
+      },
+      {
+        "heading": "同時修補網路攔截與 Private Relay 問題",
+        "paragraphs": [
+          "這次更新另外修補兩項問題：一項可能讓處於特權網路位置的攻擊者攔截網路流量；另一項 WebKit 漏洞則可能讓網站即使在 iCloud Private Relay 開啟時，仍能得知使用者的 IP 位址。MacRumors 指出，Private Relay 的問題先前曾在 iOS 26.6.1 修好，卻在 iOS 27.3 中被意外重新引入。",
+          "Apple 同日也推出 macOS Golden Gate 27.3.1、visionOS 27.3.1、watchOS 27.3.1、tvOS 27.3.1 等更新，以及針對較舊 iPhone、iPad、Mac 與 Apple Watch 的修補版本；各裝置實際能安裝的版本，仍以裝置「設定」中的軟體更新畫面為準。"
+        ]
+      },
+      {
+        "heading": "編輯分析：買二手 iPhone，先看版本再談價格",
+        "paragraphs": [
+          "編輯分析認為，安全更新狀態應列入二手 iPhone 的基本檢查清單。面交或驗機時，除了電池健康度、外觀與帳號解除狀態，也應打開「設定＞一般＞關於本機」核對 iOS 版本，並確認裝置還能正常接收後續更新；停留在舊版本、又無法更新的機型，風險與價值都和可更新機型不同。",
+          "更新前建議先完成備份並接上電源，避免中途斷電或空間不足造成中斷。若賣家宣稱已更新到最新版，也應現場實際查看版本號，不要只憑口頭說明。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "MacRumors－Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
+        "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+        "date": "2026-12-21"
+      }
+    ],
+    "publishedAt": "2026-12-22T10:08:30.105+08:00",
+    "updatedAt": "2026-12-22T10:08:30.105+08:00"
+  },
+  {
+    "slug": "oppo-a7-ultra-12000mah-battery-december-24-launch",
+    "title": "OPPO A7 Ultra 確認 12,000mAh 電池：12 月 24 日中國發表，部分規格仍屬爆料",
+    "category": "手機新品",
+    "description": "Notebookcheck 報導，OPPO 已確認 A7 Ultra 搭載 12,000mAh 電池，預定 12 月 24 日在中國正式發表；處理器、螢幕與充電等細節目前多來自爆料，售價與國際上市資訊尚未公布。",
+    "sections": [
+      {
+        "heading": "官方已確認的是電池容量與發表日期",
+        "paragraphs": [
+          "Notebookcheck 於 12 月 22 日報導，OPPO 已確認 A7 Ultra 的電池典型容量為 12,000mAh（44.88Wh），額定容量為 11,640mAh（43.54Wh）。OPPO 依實驗室測試估計，電池在 1,500 次完整充電循環後，仍可保留至少 80% 的原始容量；這是原廠實驗室數據，不等於每位使用者的實際衰退速度。",
+          "報導指出，A7 Ultra 將於 12 月 24 日在中國正式發表，售價與國際市場上市安排尚未公布。顏色方面，報導列出雪白、亮紅與沙月灰等選項，白色版本背蓋帶有雪花紋理；記憶體與儲存組合則傳有 6GB+256GB 至 12GB+512GB 共五種。"
+        ]
+      },
+      {
+        "heading": "處理器與螢幕規格仍待發表會確認",
+        "paragraphs": [
+          "其餘規格目前主要來自爆料：微博爆料者稱 A7 Ultra 將採用 MediaTek Dimensity 7400 Max、6.78 吋平面 1.5K 螢幕，並可能支援 80W 有線充電；其他傳聞還包括塑膠邊框、立體聲喇叭與光學螢幕下指紋辨識。這些都不是 OPPO 已正式公布的內容，發表前仍可能調整。",
+          "報導另外提到，A7 Ultra 具備 5,000 萬畫素主鏡頭與 5,000 萬畫素前鏡頭、IP69K 防塵防水等級，並運行 ColorOS 17。讀者應把「官方確認」與「爆料規格」分開看待，尤其不要在價格未公布前，就先把傳聞規格當成購買保證。"
+        ]
+      },
+      {
+        "heading": "編輯分析：大電池之外，還要看重量與地區版本",
+        "paragraphs": [
+          "編輯分析認為，12,000mAh 是這款手機最明確的賣點，對重視續航、常在外使用導航或熱點分享的人有吸引力；但電池變大通常也牽涉機身重量、厚度與握持感，報導尚未提供這些數字，實際手感要等發表與上手資訊。",
+          "若日後考慮跨區購買或買二手，應先核對地區版本、支援頻段、系統語言與 Google 服務、保固範圍，以及電池健康度與充電循環狀況。中國發表不代表台灣會同步上市，台灣售價與上市時間仍待官方公布。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Notebookcheck－Oppo set to launch 5G smartphone with massive 12,000 mAh battery",
+        "url": "https://www.notebookcheck.net/Oppo-set-to-launch-5G-smartphone-with-massive-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage.1484977.0.html",
+        "date": "2026-12-22"
+      }
+    ],
+    "publishedAt": "2026-12-22T10:08:30.105+08:00",
+    "updatedAt": "2026-12-22T10:08:30.105+08:00"
+  },
+  {
+    "slug": "honor-magic9-pro-max-middle-east-launch-december-21",
+    "title": "HONOR Magic9 Pro Max 進軍中東：雙 2 億畫素 ARRI 相機，國際版與中國版規格不同",
+    "category": "手機新品",
+    "description": "HONOR 於 12 月 21 日在沙烏地阿拉伯利雅德發表 Magic9 Pro Max，主打與 ARRI 合作的雙 2 億畫素相機與 AI 影像功能；國際版提供 12GB 記憶體與 8,000mAh 電池，與中國版的規格配置並不完全相同。",
+    "sections": [
+      {
+        "heading": "利雅德發表，鎖定海灣市場高階買家",
+        "paragraphs": [
+          "新華社於 12 月 21 日報導，HONOR 當天在沙烏地阿拉伯首都利雅德推出旗艦手機 Magic9 Pro Max，把最新的行動影像與 AI 技術帶進沙烏地及更廣泛的海灣市場。相機系統與德國電影技術公司 ARRI 合作開發，主打專業電影級影像能力。",
+          "TechnoSports 於 12 月 22 日的整理指出，阿聯酋已開放預購，12GB+256GB 版本售價為 4,499 阿聯酋迪拉姆，12GB+512GB 版本為 4,999 迪拉姆；沙烏地預購則於 12 月 21 日開放。這些是當地市場價格，不代表台灣售價，台灣是否上市也尚未在報導中公布。"
+        ]
+      },
+      {
+        "heading": "雙 2 億畫素相機與 8,000mAh 電池",
+        "paragraphs": [
+          "報導列出的國際版規格包括：2 億畫素主鏡頭（1/1.28 吋感光元件）與 2 億畫素長焦鏡頭（1/1.4 吋、3.5 倍光學變焦），另有 5,000 萬畫素超廣角與 5,500 萬畫素前鏡頭。ARRI CINEMA 模式支援 ARRI LogC3 曲線、10-bit 色深與多種 ARRI Looks，可錄製最高 4K 60fps 影片。",
+          "效能方面，Magic9 Pro Max 搭載 Snapdragon 8 Elite Extreme Gen 6，配備 6.8 吋 LTPO OLED 螢幕；電池為 8,000mAh 矽碳電池，支援 100W 有線與 80W 無線快充。國際版運行基於 Android 17 的 MagicOS 11，內建 Google 行動服務，專屬 AI 按鍵改為喚醒 Gemini。"
+        ]
+      },
+      {
+        "heading": "編輯分析：跨區買旗艦，先分清版本差異",
+        "paragraphs": [
+          "編輯分析提醒，Magic9 Pro Max 的國際版與中國版並非完全相同：國際版為 12GB 記憶體配 256GB 或 512GB 儲存，16GB+1TB 版本僅在中國提供，電池容量也與中國版不同。日後若在二手市場看到這款手機，標示的容量、電池與系統服務都應逐項核對，不要只看型號名稱就假設規格一致。",
+          "跨區購買時還應確認支援頻段、保固適用地區、充電器規格與帳號解除狀態。高階影像規格是賣點，但實際成像品質仍需零售機評測驗證；在台灣上市資訊公布前，也不宜把中東售價直接換算成台灣行情。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "China Economic Net（新華社）－China's HONOR launches flagship smartphone in Saudi Arabia",
+        "url": "http://en.ce.cn/main/latest/202612/t20261222_3337895.shtml",
+        "date": "2026-12-21"
+      },
+      {
+        "name": "TechnoSports－Honor Magic9 Pro Max Launches in UAE and Saudi Arabia",
+        "url": "https://technosports.co.in/honor-magic9-pro-max-middle-east-launch/",
+        "date": "2026-12-22"
+      }
+    ],
+    "publishedAt": "2026-12-22T10:08:30.105+08:00",
+    "updatedAt": "2026-12-22T10:08:30.105+08:00"
   }
 ]
