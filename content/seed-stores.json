@@ -294,10 +294,10 @@
   "source": "SOGI手機王店家頁 https://www.sogi.com.tw/shops/1457/info, 2026-12-20 查證"
  },
  {
-  "address": "台北市士林區大北路63號",
+  "address": "台北市士林區文林路144巷2號",
   "city": "台北市",
-  "claimed": false,
-  "claimedStoreId": "",
+  "claimed": true,
+  "claimedStoreId": "cecca0eb-5eec-412f-9793-cfcfa0be0c08",
   "district": "士林區",
   "hours": "週一至週六 13:00–22:00",
   "id": "tong-xun-wu-zu-taipei",
