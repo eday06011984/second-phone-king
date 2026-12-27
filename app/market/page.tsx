@@ -42,7 +42,7 @@ export default async function Page() {
         const high = Math.max(...prices);
         return <li key={brand}><a href={`/brands/${brand}`}>{brand === "Apple" ? "二手 iPhone" : `${brand} 二手機`}</a> · {prices.length ? `${prices.length} 件有標價，NT$ ${format(low)}${low === high ? "" : `～${format(high)}`}` : "目前沒有可比較的刊登價"}</li>;
       })}</ul>
-      <p><a href="/guides/compare-used-phone-prices">怎麼比較同款二手機的總成本？</a> · <a href="/used-phones">第一次買二手機的選購指南</a></p>
+      <p><a href="/market/prices">看熱門型號的刊登價格帶（二手機行情）</a> · <a href="/guides/compare-used-phone-prices">怎麼比較同款二手機的總成本？</a> · <a href="/used-phones">第一次買二手機的選購指南</a></p>
     </section>}
     </>
   );

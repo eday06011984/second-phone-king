@@ -12,7 +12,11 @@
 - 二手機行情與搜尋：https://xn--4kq449bj1fmzj.tw/market — 依品牌、型號、容量、預算與地區搜尋店家刊登的二手機並比較價格。
 - 全台店家目錄：https://xn--4kq449bj1fmzj.tw/stores — 收錄 221 家實體店家頁面，可依縣市查找店家地址、電話與服務項目。
 - 高雄二手機專頁：https://xn--4kq449bj1fmzj.tw/kaohsiung — 高雄二手機買賣、收購與驗機指南。
+- 台北二手機專頁：https://xn--4kq449bj1fmzj.tw/taipei — 台北二手機買賣、收購與驗機指南。
+- 台中二手機專頁：https://xn--4kq449bj1fmzj.tw/taichung — 台中二手機買賣、收購與驗機指南。
+- 二手機行情價格帶：https://xn--4kq449bj1fmzj.tw/market/prices — 依站內店家實際刊登即時彙整，同型號同容量分組的刊登筆數與最低–最高刊登價（刊登價非成交價，樣本不足標示資料累積中）。
 - 驗機與購機指南：https://xn--4kq449bj1fmzj.tw/guides — 驗機清單、比價方法、電池與成色、店家保固等購機知識。
+- 台灣買二手機哪裡安全：https://xn--4kq449bj1fmzj.tw/guides/where-to-buy-used-phones-safely — 四種購買管道（平台刊登店家、實體店家、個人面交、電商認證二手機）的優點、風險、保固與驗機方式比較。
 - 賣機估價：https://xn--4kq449bj1fmzj.tw/sell — 填表申請估價，專人聯絡，價格合適再賣。
 - 店家免費上架：https://xn--4kq449bj1fmzj.tw/join — 實體手機店免費加入刊登的申請方式與說明。
 - 關於二手機王：https://xn--4kq449bj1fmzj.tw/about — 平台介紹、商品資訊與交易責任、店家刊登與編輯原則。

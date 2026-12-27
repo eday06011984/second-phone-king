@@ -1,5 +1,6 @@
 /** Editorial relationships, not keyword matching or inferred product endorsements. */
 export const relatedGuideSlugs: Readonly<Record<string, readonly string[]>> = {
+  'where-to-buy-used-phones-safely': ['store-vs-private-seller', 'used-phone-checklist', 'store-warranty'],
   'iphone-parts-history': ['used-iphone-activation', 'battery-and-condition', 'used-phone-checklist'],
   'used-iphone-activation': ['iphone-parts-history', 'used-phone-checklist', 'store-warranty'],
   'used-pixel-update-support': ['used-phone-checklist', 'compare-used-phone-prices', 'store-warranty'],
