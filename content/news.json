@@ -10465,5 +10465,119 @@
     "title": "vivo Pad 6 與 Pad SE 2 定檔 1 月 5 日：11 吋機身僅 475 克",
     "publishedAt": "2026-12-30T10:07:43+08:00",
     "updatedAt": "2026-12-30T10:07:43+08:00"
+  },
+  {
+    "slug": "honor-tablet-x10-note-7-5-inch-9000mah-china-sale",
+    "title": "榮耀 Tablet X10 Note 中國開賣：7.5 吋大手機、9,000mAh",
+    "category": "平板新品",
+    "description": "榮耀 Tablet X10 Note 已在中國開賣，7.5 吋 120Hz LCD、支援雙卡 5G 通話，搭載 Snapdragon 4 Gen 4 與 9,000mAh 電池，售價人民幣 1,899 元起，海外上市資訊未公布。",
+    "publishedAt": "2026-12-31T10:06:23+08:00",
+    "updatedAt": "2026-12-31T10:06:23+08:00",
+    "sections": [
+      {
+        "heading": "名為平板，實際更像一支寬螢幕大手機",
+        "paragraphs": [
+          "GSMArena 12 月 30 日報導，榮耀上週預告的 Tablet X10 Note 已如期在中國開賣。雖然歸在平板產品線，它支援雙卡 5G 連線與通話功能，定位更接近一支螢幕特別寬大的手機。",
+          "螢幕為 7.5 吋 LCD，比例 16:9，更新率 120Hz。機身厚 7.9 毫米、重 278 克，配色有幸運紅、月影白與曜石黑三種。"
+        ]
+      },
+      {
+        "heading": "Snapdragon 4 Gen 4，最高 8GB＋512GB",
+        "paragraphs": [
+          "處理器採用 Snapdragon 4 Gen 4，最高搭配 8GB 記憶體與 512GB 儲存，並支援最高 2TB microSD 記憶卡擴充。相機為後置 5,000 萬畫素主鏡頭與 500 萬畫素前鏡頭，電池容量 9,000mAh。",
+          "其他規格包括 IP69K 防護、基於 Android 17 的 MagicOS 11、Wi-Fi 5、藍牙 5.1、GPS、NFC、雙揚聲器與側邊指紋辨識，取向是影音與日常通訊，不是高效能遊戲機型。"
+        ]
+      },
+      {
+        "heading": "編輯分析：人民幣 1,899 元起，海外未公布",
+        "paragraphs": [
+          "中國售價自 6GB＋128GB 版本的人民幣 1,899 元起，報導提到搭配當地政府補貼後可降至人民幣 1,614.15 元；這是中國市場價格與補貼條件，不是台灣售價，榮耀尚未公布海外上市計畫。",
+          "編輯分析認為，7.5 吋 16:9 的寬螢幕對看影片很友善，但 278 克的重量長時間單手握持仍要留意。日後若在二手或跨區通路看到這類機型，務必先確認 5G 頻段是否支援本地電信、雙卡與通話功能是否正常，以及是否為中國版系統。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "GSMArena－Honor Tablet X10 Note is official with a 7.5 inch display and a 9,000 mAh battery",
+        "url": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php",
+        "date": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-galaxy-buds4-pro-buds3-pro-hearing-aid-us",
+    "title": "Galaxy Buds Pro 在美變身助聽器：三星聽力功能上線",
+    "category": "配件消息",
+    "description": "三星美國 12 月 29 日宣布，Galaxy Buds4 Pro 與 Buds3 Pro 新增經 FDA 許可的助聽功能、約 5 分鐘聽力測試與聽力保護，限美國與 18 歲以上輕至中度聽損使用者，需搭配 Android 17 以上 Galaxy 手機。",
+    "publishedAt": "2026-12-31T10:06:23+08:00",
+    "updatedAt": "2026-12-31T10:06:23+08:00",
+    "sections": [
+      {
+        "heading": "耳機直接當非處方助聽器，12 月 29 日起限美國",
+        "paragraphs": [
+          "三星美國 12 月 29 日官方宣布，Galaxy Buds4 Pro 與 Galaxy Buds3 Pro 即日起在美國開放 Hearing Aid 助聽功能，這項功能已取得美國食品藥物管理局（FDA）許可，讓耳機可作為非處方助聽器，供 18 歲以上、自覺有輕至中度聽力損失的成年人使用。",
+          "功能整合在 Galaxy Buds 設定選單的 Hearing Health 頁面裡；首次使用時需另外從 Galaxy Store 下載 Hearing Care 應用程式，聽力測試結果與聲音暴露資訊也能在 Samsung Health 查看。"
+        ]
+      },
+      {
+        "heading": "先做 5 分鐘聽力測試，再依個人聽力圖放大聲音",
+        "paragraphs": [
+          "使用者要先完成 Hearing Test：約 5 分鐘的自我檢測，以純音測聽評估多個頻率下能聽到的最小聲音，產生個人聽力圖，並分成從正常到重度至極重度共七個等級。",
+          "助聽功能會依測試結果與臨床常用的 NAL-NL2 公式調整放大，使用者還能自行微調音量、聲音方向與背景降噪。Hearing Protection 則在環境模式下、周遭噪音超過 80 分貝時自動降低感知音量，最高可減少約 20 分貝。"
+        ]
+      },
+      {
+        "heading": "編輯分析：需 Android 17 以上 Galaxy 手機，台灣未開放",
+        "paragraphs": [
+          "使用條件要注意：助聽功能需搭配 Android 17 以上的 Samsung Galaxy 手機，且目前只在美國開放，三星沒有公布台灣等其他市場的時間。功能也不能取代醫師的診斷與治療，自覺聽損嚴重者仍應找聽力專業人員評估。",
+          "編輯分析認為，這次更新讓已售出的兩款 Pro 耳機多了實用的健康功能，二手交易時除了耳機本身的電池與降噪狀態，也值得確認機型版本與手機系統是否符合開啟條件；但台灣尚未開放，不要把美國功能當成在台可用的賣點。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Samsung Newsroom US－Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US",
+        "url": "https://news.samsung.com/us/samsung-introduces-fda-cleared-hearing-aid-additional-features-galaxy-buds",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "slug": "blackview-fort-90-rugged-6000mah-glove-touch-android-17",
+    "title": "Blackview Fort 90 強固機亮相：6,000mAh、手套也能觸控",
+    "category": "手機新品",
+    "description": "Blackview 發表強固手機 Fort 90，IP68 與 IP69K 防護、MIL-STD-810H、6.56 吋可戴手套觸控的 90Hz 螢幕與 6,000mAh 電池，搭載 Helio G81 與 Android 17；官方售價與上市日期尚未公布。",
+    "publishedAt": "2026-12-31T10:06:23+08:00",
+    "updatedAt": "2026-12-31T10:06:23+08:00",
+    "sections": [
+      {
+        "heading": "11.6 毫米機身，IP68、IP69K 加軍規標準",
+        "paragraphs": [
+          "Notebookcheck 12 月 30 日報導，Blackview 發表新款強固手機 Fort 90，主打不像傳統強固機那麼笨重：機身 175 x 83 x 11.6 毫米、重 260 克，並具備 IP68 與 IP69K 防塵防水，可在 1.5 米水深下撐 30 分鐘，也通過 MIL-STD-810H 軍規標準。",
+          "螢幕為 6.56 吋 IPS 面板，解析度 1,612 x 720，更新率 90Hz、亮度 450 尼特，最大實用特點是戴著手套也能觸控操作，對工地、倉儲或戶外工作情境更方便。"
+        ]
+      },
+      {
+        "heading": "Helio G81、4GB＋128GB，沒有 5G",
+        "paragraphs": [
+          "硬體採用聯發科 Helio G81 處理器，實體記憶體 4GB、儲存 128GB，廠商宣傳的 16GB 記憶體中有 12GB 是虛擬擴充；可用 microSD 卡擴充最高 2TB，但會占用第二張 SIM 卡槽。",
+          "電池 6,000mAh、支援 18W 充電，連線有 NFC、Wi-Fi 5 與藍牙 5.4，但不支援 5G。後置相機僅 1,300 萬畫素，系統為 Android 17，廠商承諾三年系統更新。"
+        ]
+      },
+      {
+        "heading": "編輯分析：官方售價未公布，通路參考價先別當定價",
+        "paragraphs": [
+          "Blackview 尚未公布 Fort 90 的官方售價與上市日期。報導提到哥倫比亞通路商預期 2027 年 1 月到貨、參考價約 120 美元，但那不含稅金、進口與運費，且該通路列出的處理器資訊與原廠不一致，只能當未定案的參考，不能當正式定價。",
+          "編輯分析提醒，這支手機的取捨很清楚：防護、手套觸控與大電池優先，效能、相機與 5G 讓位。日後在二手市場挑強固機，除了功能，也要檢查防水膠條、機身裂痕與是否拆修過，因為這些都會直接影響原本的防護能力。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Notebookcheck－New rugged Android 17 smartphone unveiled with 128 GB storage, 6,000 mAh battery, and NFC",
+        "url": "https://www.notebookcheck.net/New-rugged-Android-17-smartphone-unveiled-with-128-GB-storage-6-000-mAh-battery-and-NFC.1491885.0.html",
+        "date": "2026-12-30"
+      }
+    ]
   }
 ]
