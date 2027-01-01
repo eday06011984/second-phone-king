@@ -10579,5 +10579,119 @@
         "date": "2026-12-30"
       }
     ]
+  },
+  {
+    "slug": "honor-play-90-pro-8300mah-ip69k-china-listing",
+    "title": "榮耀 Play 90 Pro 中國上架：8,300mAh、IP69K",
+    "category": "手機新品",
+    "description": "榮耀 Play 90 Pro 已上架中國官方商店，8,300mAh 電池配 45W 充電、IP68／IP69／IP69K 防護與 Snapdragon 4 Gen 4，6GB＋256GB 售價人民幣 2,599 元，目前僅開放到貨通知，海外上市未公布。",
+    "publishedAt": "2027-01-01T10:07:09+08:00",
+    "updatedAt": "2027-01-01T10:07:09+08:00",
+    "sections": [
+      {
+        "heading": "大電池加三重防護，先上架但還不能下單",
+        "paragraphs": [
+          "Notebookcheck 12 月 31 日報導，榮耀已把 Play 90 Pro 放上中國官方商店。電池容量 8,300mAh，支援 45W 有線充電與有線反向充電；防護等級同時列出 IP68、IP69 與 IP69K，涵蓋浸水以及高溫高壓水柱情境。",
+          "不過商店頁目前只能登記到貨通知，還不能直接下單；榮耀也只寫 2026 年 12 月上市，沒有給出確切開賣日，更沒有公布中國以外市場的計畫。"
+        ]
+      },
+      {
+        "heading": "6.87 吋 120Hz 螢幕，入門處理器與 5,000 萬畫素主鏡頭",
+        "paragraphs": [
+          "規格方面，Play 90 Pro 採用 6.87 吋 LCD，解析度 1,592 x 720、更新率 120Hz、亮度最高 1,020 尼特，處理器為 Snapdragon 4 Gen 4，支援 5G 與 NFC，系統是基於 Android 16 的 MagicOS 10。",
+          "相機為後置 5,000 萬畫素與前置 500 萬畫素。機身 168.3 x 78.5 x 8.3 毫米、重 216.5 克，配色有橘、白、黑三種。"
+        ]
+      },
+      {
+        "heading": "編輯分析：型號與 Play 11 相同，買之前先核對版本",
+        "paragraphs": [
+          "值得留意的是，Notebookcheck 查到 Play 90 Pro 的型號 MRK-AN00 與入網許可編號，都與榮耀 9 月在中國推出的 Play 11 相同，主要規格也一致，但榮耀並未說明兩者關係。中國售價 6GB＋256GB 為人民幣 2,599 元、8GB＋256GB 為 2,899 元，同容量的 Play 11 定價則低了 900 元。",
+          "編輯分析提醒，日後若在跨區或二手通路看到這類機型，不要只看產品名稱，先核對型號、記憶體與儲存容量、系統是否為中國版，再確認本地 5G 頻段與保固條件，避免用較高的價格買到規格相同的版本。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Notebookcheck－New Honor phone with 8,300 mAh battery costs at least 45% more than older model with same key specs",
+        "url": "https://www.notebookcheck.net/New-Honor-phone-with-8-300-mAh-battery-costs-at-least-45-more-than-older-model-with-same-key-specs.1492155.0.html",
+        "date": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "slug": "iphone-d0wnp0ur-exploit-ios-27-3-1-update-warning",
+    "title": "iPhone 漏洞利用加速開發：先更新到 iOS 27.3.1",
+    "category": "手機安全",
+    "description": "MacRumors 12 月 31 日報導，研究人員警告名為 d0wnp0ur 的 iOS 漏洞利用正被快速改版，只要造訪遭入侵網站就可能被竊取登入資料；蘋果已在 iOS 27.3 修補主要 Safari 漏洞，最新版本為 12 月 21 日的 iOS 27.3.1，尚未更新的 iPhone 估計約 3.5 億支。",
+    "publishedAt": "2027-01-01T10:07:09+08:00",
+    "updatedAt": "2027-01-01T10:07:09+08:00",
+    "sections": [
+      {
+        "heading": "不用下載、不用點按，造訪惡意網站就可能中招",
+        "paragraphs": [
+          "MacRumors 12 月 31 日引述 Reuters 報導，行動安全公司 iVerify 與瀏覽器安全公司 Report URI 指出，有不明團隊正測試並改良一套結合兩個漏洞的 iOS 利用程式，研究人員將它稱為 d0wnp0ur。",
+          "這套利用程式透過遭入侵的網站散布，若攻擊成功，可能竊取登入資料，讓攻擊者在沒有密碼或雙重驗證的情況下登入使用者帳號。研究人員也強調，它目前還不算穩定，但成功率已足以對未更新的裝置構成風險。"
+        ]
+      },
+      {
+        "heading": "公開程式碼 14 小時內就被用上，改版逾 400 次",
+        "paragraphs": [
+          "讓研究人員特別警覺的是改版速度：iVerify 表示，攻擊者在公開利用程式碼於 12 月 27 日出現後約 14 小時，就把它用在實際網站上；到週三為止，程式碼據報已被修改 433 次，甚至曾在一小時內改了 40 次。",
+          "蘋果已經在 iOS 27.3 修補其中主要的 Safari 漏洞，舊款 iPad 則有 iPadOS 26.7.4。但 iVerify 估計，仍有約 3.5 億支、約占使用中 iPhone 三分之一的裝置尚未更新到 iOS 27.3；這是研究機構的估計，不是蘋果公布的數字。"
+        ]
+      },
+      {
+        "heading": "編輯分析：先到設定裡檢查，別等通知跳出來",
+        "paragraphs": [
+          "蘋果目前最新的版本是 12 月 21 日推出的 iOS 27.3.1，還包含額外的安全修補。使用者可以到「設定」→「一般」→「軟體更新」主動檢查，安裝自己機型能取得的最新版本，不要只等系統自動跳出通知。",
+          "編輯分析認為，這件事對二手機交易尤其重要：交機前賣方完成重置之外，買方拿到手機後第一件事就是連上可信網路把系統更新到最新版，再登入自己的帳號與密碼，避免在舊版本上輸入重要憑證。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "MacRumors－Why You Should Update iPhone Software Before the New Year",
+        "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+        "date": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "slug": "samsung-galaxy-fit4-leak-1-7-inch-january-21",
+    "title": "Galaxy Fit4 規格流出：1.7 吋螢幕、傳 1 月 21 日登場",
+    "category": "穿戴裝置",
+    "description": "Notebookcheck 12 月 31 日引述 Dealabs 流出資訊，三星 Galaxy Fit4 傳將升級 1.7 吋 AMOLED、237mAh 電池與 32MB 記憶體，售價接近 Fit3，並傳 1 月 21 日登場；以上都還未經三星官方證實。",
+    "publishedAt": "2027-01-01T10:07:09+08:00",
+    "updatedAt": "2027-01-01T10:07:09+08:00",
+    "sections": [
+      {
+        "heading": "螢幕變大、電池變大，重量反而更輕",
+        "paragraphs": [
+          "Notebookcheck 12 月 31 日報導，根據 Dealabs 流出的資料，三星 Galaxy Fit4 的螢幕將從 Fit3 的 1.6 吋放大到 1.7 吋 AMOLED，解析度 258 x 428、亮度最高 600 尼特，並支援 Always-On 顯示。",
+          "電池從 208mAh 增至 237mAh，流出資料稱關閉 Always-On 時續航最長約 15 天、開啟時約 4 天，磁吸充電約 40 分鐘可充到 70%。鋁合金錶身為 43.5 x 28.4 x 9.9 毫米，不含錶帶重量 17.4 克，比上一代更輕。"
+        ]
+      },
+      {
+        "heading": "記憶體翻倍、藍牙 5.4，健康功能小幅新增",
+        "paragraphs": [
+          "其他流出規格包括記憶體從 16MB 翻倍到 32MB、儲存 256MB、藍牙從 5.3 升到 5.4，配對手機需 Android 13 以上；但仍沒有 Wi-Fi 與內建 GPS 的資訊。錶帶為可更換的矽膠錶帶，配色有黑、銀與水綠三種，防護維持 5ATM 與 IP68。",
+          "健康與運動功能大多延續 Fit3，包括心率、血氧、壓力、睡眠與超過 100 種運動模式，新增正念專區與壓力過高提醒；緊急求救則傳可每 15 分鐘回報位置、最長 24 小時。這些都來自流出資料，實際功能以三星正式公布為準。"
+        ]
+      },
+      {
+        "heading": "編輯分析：價格傳接近 Fit3，但日期與售價都未證實",
+        "paragraphs": [
+          "售價方面，流出資訊稱法國約 69 至 72 歐元、英國 59 英鎊，與 Fit3 上市價格接近，並傳出 1 月 21 日登場；但 Notebookcheck 也明確指出，這個日期尚未獲得三星證實，三星至今沒有正式發表 Fit4。",
+          "編輯分析提醒，想等新款的人可以先觀望官方消息；若現在就要買 Fit3 等現有手環，二手交易時記得確認錶帶扣具、充電接點與心率感測是否正常，並核對配對手機的系統版本是否符合要求。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Notebookcheck－Samsung Galaxy Fit4 gets bigger battery, screen, and 2x RAM at almost the same price",
+        "url": "https://www.notebookcheck.net/Samsung-Galaxy-Fit4-gets-bigger-battery-screen-and-2x-RAM-at-almost-the-same-price.1491892.0.html",
+        "date": "2026-12-31"
+      }
+    ]
   }
 ]
